@@ -63,6 +63,8 @@ Plinthes anthracite, noires ou foncées sur des murs clairs : effet puissant, st
 
 **À éviter** dans les petites pièces ou pièces sombres.
 
+Sur un sol en terre cuite, nos associations pour la [tomette rouge](/couleur-tomette-rouge/) valent aussi pour les plinthes.
+
 ## Tableau récapitulatif selon le style
 
 | Style | Couleur plinthes recommandée |
@@ -82,6 +84,8 @@ Contrairement aux murs (finition mat ou velours), les plinthes doivent être pei
 - Met en valeur les moulures
 
 **Marques recommandées** : V33 "Cuisine & Bain" (résistance élevée), Dulux Valentine "Crème de Couleur Satin", Ripolin "Satin Bois & Métal".
+
+Si les plinthes font partie d'un chantier plus large, voyez [par où commencer la rénovation d'une maison ancienne](/renovation-maison-ancienne/).
 
 ## Changer la couleur des plinthes existantes
 

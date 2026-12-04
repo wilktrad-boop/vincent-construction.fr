@@ -24,6 +24,8 @@ Un relais électromécanique Finder est un composant d'automatisme qui permet de
 
 Finder est une marque italienne reconnue en automatisme industriel et résidentiel. Leurs relais sont très répandus dans les coffrets électriques et domotique.
 
+Un relais sert aussi à commander la pompe d'une [filtration de piscine](/filtration-piscine-desjoyaux/) depuis une horloge ou un automate.
+
 ## Identifier votre relais Finder
 
 La référence est marquée sur le corps du relais. Exemples courants :
@@ -108,3 +110,5 @@ Toujours utiliser le socle prévu pour le relais. Un 8 broches ne rentre pas dan
 - [Socle relais Finder 95.05 rail DIN](https://www.amazon.fr/s?k=socle+finder+95.05&tag=wtr097-21)
 - [Multimètre numérique pour électricité](https://www.amazon.fr/s?k=multimetre+numerique+electricite&tag=wtr097-21)
 {{< /amazon >}}
+
+Le même raisonnement sur les fils et les tensions vaut pour une décoration lumineuse : voir notre [schéma de guirlande LED 3 fils](/schema-electrique-guirlande-led-3-fils/).

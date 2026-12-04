@@ -37,6 +37,8 @@ Les larves de mouches papillons se développent dans les **dépôts organiques**
 3. **Canalisations encrassées** : des dépôts épais dans les tuyaux offrent un milieu de ponte parfait
 4. **Siphon désamorcé** : si le siphon est sec (évaporation dans un WC inutilisé), les insectes accèdent librement depuis les canalisations
 
+Une évacuation mal ventilée favorise aussi les odeurs et la stagnation : voir [la prise d'air des WC](/prise-air-wc-obligatoire/).
+
 ## Comment s'en débarrasser
 
 ### Action immédiate : le nettoyage mécanique
@@ -60,6 +62,8 @@ Pour éliminer le biofilm où pondent les mouches :
 - **Aérez la pièce** : les mouches papillons aiment l'humidité stagnante
 - **Nettoyez régulièrement** le siphon avec du vinaigre blanc (1 fois par mois)
 - **Vérifiez l'étanchéité** : un joint de cuvette défectueux doit être remplacé
+
+Pour désinfecter le sol autour de la cuvette sans produit, un [balai vapeur](/balai-vapeur-silvercrest-avis/) fait le travail.
 
 ## Quand faire appel à un professionnel ?
 

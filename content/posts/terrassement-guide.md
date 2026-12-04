@@ -2,6 +2,7 @@
 title: "Terrassement : ce qu'il faut vraiment savoir avant de commencer"
 slug: "terrassement-guide-complet"
 date: 2025-09-10
+lastmod: 2026-12-04
 description: "Guide complet du terrassement : types de travaux, étapes, prix au m³, choix du terrassier et erreurs à éviter pour vos fondations."
 categories: ["Construction"]
 tags: ["terrassement", "fondation", "construction", "terrain"]
@@ -58,18 +59,22 @@ Le fond de fouille est nivelé et compacté pour offrir une assise stable aux fo
 ### 6. Réseaux et drainage
 Pose des réseaux enterrés (eau, électricité, télécom, assainissement) et du drainage périphérique si nécessaire.
 
+Les fondations sont ensuite coulées avec un [béton dosé à 350 kg/m³](/dosage-beton-350-kg/).
+
 ## Prix indicatifs
 
 | Prestation | Prix moyen |
 |-----------|-----------|
 | Décapage terre végétale | 3-6 euros/m² |
-| Terrassement en pleine masse | 25-45 euros/m³ |
+| Terrassement en pleine masse | 30-50 euros/m³ |
 | Tranchée de fondation | 15-30 euros/ml |
 | Tranchée de réseau | 10-20 euros/ml |
 | Remblaiement + compactage | 15-25 euros/m³ |
-| Évacuation des déblais | 15-30 euros/m³ |
+| Évacuation des déblais | 20-35 euros/m³ |
 
-Ces prix varient fortement selon la nature du sol (la roche coûte 3 à 5 fois plus cher que la terre meuble), l'accessibilité du terrain et la région.
+Ces prix, relevés fin 2026, varient fortement selon la nature du sol (la roche coûte 3 à 5 fois plus cher que la terre meuble), l'accessibilité du terrain et la région.
+
+Pour une simple terrasse, le décaissement est plus léger : voir [l'épaisseur d'une dalle béton de terrasse](/epaisseur-dalle-beton-terrasse/).
 
 ## Les erreurs à éviter
 
@@ -84,6 +89,8 @@ Les eaux de pluie et de ruissellement doivent être gérées pendant et après l
 
 ### Oublier les réseaux existants
 Avant de creuser, faites une **DICT** (Déclaration d'Intention de Commencement de Travaux) pour localiser les réseaux enterrés existants. Couper une canalisation de gaz ou un câble électrique peut avoir des conséquences dramatiques.
+
+Un sol mal étudié est la première cause de [fissures sur une maison](/fissure-mur-maison/).
 
 ## Comment choisir son terrassier
 

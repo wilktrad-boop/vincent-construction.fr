@@ -9,11 +9,15 @@ ShowToc: false
 
 ## Collecte de données
 
-Le site vincent-construction.fr ne collecte aucune donnée personnelle via des formulaires de contact ou d'inscription.
+Le site vincent-construction.fr collecte des données personnelles uniquement via le formulaire de [demande de devis](/devis-gratuit/) : nom, coordonnées et description de votre projet. Ces données servent exclusivement à répondre à votre demande. Elles sont transmises par l'intermédiaire du service Formspree, qui les achemine vers notre messagerie, et conservées au maximum 3 ans après notre dernier échange. Elles ne sont ni vendues ni cédées à des tiers.
+
+## Mesure d'audience
+
+Nous utilisons Rybbit, un outil de mesure d'audience respectueux de la vie privée : il ne dépose pas de cookie et ne collecte pas de donnée permettant de vous identifier personnellement.
 
 ## Cookies
 
-Ce site n'utilise pas de cookies publicitaires ou de suivi. Seuls des cookies techniques strictement nécessaires au fonctionnement du site peuvent être déposés.
+Ce site n'utilise pas de cookies publicitaires ou de suivi. Les liens affiliés Amazon peuvent déposer des cookies sur le site d'Amazon une fois que vous l'avez rejoint, selon sa propre politique. Seuls des cookies techniques strictement nécessaires au fonctionnement du site peuvent être déposés.
 
 ## Liens externes
 
@@ -27,4 +31,4 @@ Conformément au RGPD, vous disposez d'un droit d'accès, de rectification et de
 
 Cette politique de confidentialité peut être modifiée à tout moment. La date de dernière mise à jour est indiquée ci-dessous.
 
-*Dernière mise à jour : mars 2026*
+*Dernière mise à jour : décembre 2026*

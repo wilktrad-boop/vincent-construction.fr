@@ -19,6 +19,8 @@ Superior (marque distribuée en France par plusieurs importateurs) propose des p
 
 > **Précaution** : avant toute intervention, éteignez le poêle et attendez son refroidissement complet (au moins 30 minutes). Ne démontez jamais un poêle en chauffe.
 
+Si le poêle doit prendre le relais d'une vieille chaudière, comparez les solutions dans notre guide pour [remplacer une chaudière fioul](/remplacer-chaudiere-fioul/).
+
 ## Codes d'erreur courants et leur signification
 
 ### E1 — Défaut d'allumage
@@ -114,3 +116,5 @@ Si le code d'erreur réapparaît immédiatement sans avoir pu redémarrer, la pa
 - [Aspirateur à cendres pour poêle](https://www.amazon.fr/s?k=aspirateur+cendres+poele&tag=wtr097-21)
 - [Vitrocéramique nettoyant poêle](https://www.amazon.fr/s?k=nettoyant+vitre+poele+granules&tag=wtr097-21)
 {{< /amazon >}}
+
+De l'eau dans le conduit est un autre signal à ne pas ignorer : voir [eau qui coule dans le tuyau du poêle](/eau-coule-tuyau-poele/).

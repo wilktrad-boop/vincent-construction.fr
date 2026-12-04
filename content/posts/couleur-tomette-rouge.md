@@ -58,6 +58,8 @@ Le gris neutre dédramatise le sol sans l'effacer. Il modernise une pièce avec 
 
 **À éviter** : le gris trop froid (sous-ton bleu) qui fait paraître la tomette terne. Choisissez un gris à sous-ton légèrement rosé ou beige.
 
+Les [plinthes](/couleur-plinthes/) font le lien entre le sol et les murs : leur teinte compte autant que celle de la peinture.
+
 ## Les couleurs à éviter
 
 - **Rouge vif ou bordeaux** : trop proche de la tomette, crée une confusion chromatique
@@ -87,6 +89,8 @@ En cuisine, les tomettes sont souvent associées à des meubles anciens. Deux di
 2. **Cuisine contemporaine** : plans de travail en béton ciré ou pierre, meubles laqués blanc mat, pas de bois — le contraste moderne/ancien fonctionne
 
 Dans les deux cas, évitez le bois laqué brillant jaune ou rouge qui entrerait en conflit direct avec le sol.
+
+Côté plan de travail, lisez notre avis sur [la céramique](/plan-travail-ceramique-danger/) avant de choisir.
 
 ## Entretien et teinte finale
 

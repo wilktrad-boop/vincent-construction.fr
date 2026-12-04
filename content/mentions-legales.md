@@ -15,7 +15,7 @@ ShowToc: false
 
 ## Hébergement
 
-Les informations d'hébergement seront complétées prochainement.
+Le site est hébergé par **GitHub Pages**, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis — [docs.github.com](https://docs.github.com/fr/pages).
 
 ## Propriété intellectuelle
 
@@ -23,7 +23,11 @@ L'ensemble du contenu de ce site (textes, images, graphismes, logo) est protég�
 
 ## Données personnelles
 
-Ce site ne collecte aucune donnée personnelle via des formulaires. Aucun cookie de suivi publicitaire n'est utilisé.
+Les seules données personnelles collectées sont celles que vous saisissez dans le formulaire de [demande de devis](/devis-gratuit/) ; elles servent uniquement à vous répondre. Le détail figure dans notre [politique de confidentialité](/politique-de-confidentialite/). La mesure d'audience est anonyme et n'utilise aucun cookie publicitaire.
+
+## Liens affiliés
+
+Certains articles contiennent des liens vers Amazon. En tant que Partenaire Amazon, Vincent Construction réalise un bénéfice sur les achats remplissant les conditions requises, sans surcoût pour vous.
 
 ## Responsabilité
 

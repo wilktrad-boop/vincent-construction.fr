@@ -2,6 +2,7 @@
 title: "Plancher en OSB ou aggloméré : lequel choisir ?"
 slug: "plancher-osb-agglomere"
 date: 2025-11-05
+lastmod: 2026-12-04
 description: "Plancher en aggloméré ou OSB : comparatif complet sur la résistance, l'humidité, le coût et les usages recommandés pour chaque panneau."
 categories: ["Construction"]
 tags: ["plancher", "OSB", "aggloméré", "bois", "sol"]
@@ -45,11 +46,11 @@ C'est le critère décisif dans les zones exposées (sous-sol, combles, construc
 
 Pour un panneau de 18 mm en 250 x 125 cm :
 
-| Panneau | Prix indicatif (2024) |
+| Panneau | Prix indicatif (fin 2026) |
 |---------|-----------------------|
-| OSB 3 | 18 à 25 € |
-| Aggloméré P2 | 10 à 15 € |
-| Aggloméré P5 (hydrofuge) | 18 à 22 € |
+| OSB 3 | 20 à 28 € |
+| Aggloméré P2 | 11 à 16 € |
+| Aggloméré P5 (hydrofuge) | 19 à 25 € |
 
 L'aggloméré standard est moins cher, mais si l'on compare l'aggloméré P5 à l'OSB 3, la différence de prix est faible pour une résistance nettement inférieure.
 
@@ -76,6 +77,8 @@ L'OSB cloué ou vissé sur les solives forme un plancher brut robuste, sur leque
 
 **OSB 3 ou OSB 4** uniquement, pour sa résistance à l'humidité et aux charges.
 
+Dans les combles, la question du plancher se pose aussi avant une [isolation des combles perdus](/prix-isolation-combles-perdus/) : un plancher posé sur l'isolant l'écrase et lui fait perdre son efficacité.
+
 ## Fixation et pose
 
 L'OSB et l'aggloméré se posent de la même façon :
@@ -85,6 +88,8 @@ L'OSB et l'aggloméré se posent de la même façon :
 - **Pose en quinconce** pour éviter les croisements de joints sur la même solive
 
 La colle à parquet en supplément des vis élimine les craquements.
+
+Les panneaux reposent sur des solives solidement fixées : voir [la fixation de solive sans sabot](/fixation-solive-sans-sabot/).
 
 ## Conclusion
 

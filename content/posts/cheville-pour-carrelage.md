@@ -50,7 +50,7 @@ Dans une salle de bain avec carrelage sur placo, il faut des chevilles conçues 
 - **Cheville parapluie** : efficace pour carreaux minces, montage rapide
 - **Cheville à bascule métallique** : charge admissible plus élevée, utile pour radiateurs ou miroirs lourds
 
-> Voir notre article sur la [taille de cheville Molly BA13](/posts/taille-cheville-molly-ba13/) pour les charges et diamètres détaillés.
+> Voir notre article sur la [taille de cheville Molly BA13](/taille-cheville-molly-ba13/) pour les charges et diamètres détaillés.
 
 ### 3. Cheville chimique (charges lourdes)
 
@@ -79,6 +79,8 @@ Ces valeurs sont données pour une fixation en traction verticale (charge suspen
 4. Insérez la cheville délicatement, en tapant si nécessaire avec un marteau en caoutchouc
 5. Vissez progressivement en contrôlant la pression sur le carreau
 6. Arrêtez dès que la cheville est bloquée — ne pas serrer à fond au risque de fissurer
+
+Dans une salle de bain, ne percez jamais dans la zone d'étanchéité d'une [douche à l'italienne](/fenetre-douche-italienne/) sans refaire le joint d'étanchéité autour de la cheville.
 
 ## Erreurs fréquentes
 

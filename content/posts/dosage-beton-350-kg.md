@@ -25,6 +25,8 @@ Le dosage béton à 350 kg correspond à un béton de structure classique. C'est
 
 Pour un simple mortier de pose (briques, parpaings), on descend à 250-300 kg. Pour un béton de propreté, 150 kg suffisent.
 
+C'est le dosage courant pour un [surbot](/surbot-beton/) ou une [dalle de terrasse](/epaisseur-dalle-beton-terrasse/).
+
 ## Proportions pour 1 m³ de béton à 350 kg
 
 Voici les quantités exactes pour obtenir 1 m³ de béton dosé à 350 kg/m³ :

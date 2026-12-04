@@ -59,6 +59,8 @@ Les plastiques sont fins, les clipsages parfois fragiles. Le câble d'alimentati
 ### Patins microfibre moyens
 Les patins fournis font le job, mais s'usent vite. Prévoyez d'en racheter (comptez 8-12 euros les 4 patins compatibles). Les patins de rechange universels fonctionnent généralement bien.
 
+Sur un sol ancien en terre cuite, vérifiez la finition avant de passer la vapeur : nos conseils sur la [tomette rouge](/couleur-tomette-rouge/) abordent aussi son entretien.
+
 ## Comparaison avec la concurrence
 
 | Critère | Silvercrest (Lidl) | Kärcher SC 3 | Bissell PowerFresh |
@@ -83,3 +85,5 @@ En revanche, si vous avez une grande surface à nettoyer, du parquet, ou si vous
 - [Bissell PowerFresh - Balai vapeur](https://www.amazon.fr/s?k=bissell+powerfresh+balai+vapeur&tag=wtr097-21)
 - [Patins microfibre universels pour balai vapeur](https://www.amazon.fr/s?k=patins+microfibre+balai+vapeur+universel&tag=wtr097-21)
 {{< /amazon >}}
+
+Pour équiper l'atelier plutôt que la maison, lisez notre [avis sur l'outillage Erbauer](/erbauer-avis/).

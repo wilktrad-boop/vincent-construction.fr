@@ -2,6 +2,7 @@
 title: "Rénovation maison ancienne : par où commencer et combien ça coûte"
 slug: "renovation-maison-ancienne"
 date: 2025-12-05
+lastmod: 2026-12-04
 description: "Guide complet pour rénover une maison ancienne : diagnostic, ordre des travaux, budget, aides et erreurs à éviter."
 categories: ["Rénovation"]
 tags: ["rénovation", "maison ancienne", "budget", "travaux"]
@@ -48,6 +49,8 @@ L'ordre logique des travaux est toujours le même :
 
 Ne faites jamais les finitions avant d'avoir réglé les problèmes d'humidité et de structure. C'est l'erreur la plus courante et la plus coûteuse.
 
+Le diagnostic doit aussi repérer les [fissures](/fissure-mur-maison/) et leur évolution : c'est ce qui sépare un simple rafraîchissement d'une reprise de structure.
+
 ## Budget : combien coûte la rénovation d'une maison ancienne ?
 
 | Niveau de rénovation | Prix au m² | Maison de 120 m² |
@@ -66,16 +69,21 @@ Ne faites jamais les finitions avant d'avoir réglé les problèmes d'humidité 
 - **Menuiseries extérieures** : 6 000 - 15 000 euros
 - **Chauffage** : 5 000 - 15 000 euros (pompe à chaleur)
 
+Pour le poste chauffage, voyez notre comparatif pour [remplacer une chaudière fioul](/remplacer-chaudiere-fioul/).
+
 ## Les aides à la rénovation
 
-- **MaPrimeRénov'** : de 2 000 à 25 000 euros selon les travaux et les revenus
-- **MaPrimeRénov' Parcours accompagné** : jusqu'à 63 000 euros pour une rénovation globale
-- **Éco-PTZ** : prêt à taux zéro jusqu'à 50 000 euros
-- **CEE** : primes énergie des fournisseurs
-- **TVA à 5,5%** : sur les travaux d'amélioration énergétique
-- **Aides de l'Anah** : pour les propriétaires modestes
+Les aides ont été fortement resserrées en 2026. Voici ce qui reste en vigueur fin 2026 :
 
-**Conseil** : faites appel à un **Accompagnateur Rénov'** (anciennement audit énergétique) avant de démarrer. C'est obligatoire pour MaPrimeRénov' Parcours accompagné et ça vous donne une feuille de route claire.
+- **MaPrimeRénov' rénovation d'ampleur** : la voie principale pour une maison ancienne. Elle concerne les logements classés **E, F ou G** au DPE, qui doivent gagner au moins **2 classes** avec au moins 2 gestes d'isolation. Les dépenses sont plafonnées à 30 000 euros HT (gain de 2 classes) ou 40 000 euros HT (3 classes et plus), avec une prise en charge de 80 %, 60 %, 45 % ou 10 % selon les revenus. Depuis le 1er septembre 2026, une chaudière gaz ou fioul ne peut plus faire partie du projet en maison individuelle.
+- **MaPrimeRénov' par geste** : réservée aux ménages aux revenus modestes et intermédiaires, elle ne finance plus que les pompes à chaleur, le raccordement à un réseau de chaleur, la dépose d'une cuve à fioul et l'audit énergétique. L'isolation (murs, combles, fenêtres) en est sortie en 2026.
+- **Éco-PTZ** : prêt à taux zéro de 15 000 à 50 000 euros, jusqu'au 31 décembre 2027
+- **CEE** : primes énergie des fournisseurs, notamment le Coup de pouce Chauffage pour quitter le fioul
+- **TVA à 5,5 %** : sur les travaux d'amélioration énergétique (10 % pour les autres travaux de rénovation)
+
+**Conseil** : faites appel à un **Accompagnateur Rénov'** avant de démarrer. Il est obligatoire pour la rénovation d'ampleur et vous donne une feuille de route chiffrée. Le premier rendez-vous passe par un conseiller [France Rénov'](https://france-renov.gouv.fr/), gratuit. Les barèmes 2027 n'étant pas encore publiés, faites valider votre plan de financement avant de signer.
+
+Les combles restent souvent le premier poste rentable : voir [le prix de l'isolation des combles perdus](/prix-isolation-combles-perdus/).
 
 ## Les erreurs classiques en rénovation ancienne
 

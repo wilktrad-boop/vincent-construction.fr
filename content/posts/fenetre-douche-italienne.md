@@ -65,6 +65,8 @@ Si la fenêtre est dans la zone de projection directe, une **paroi fixe en verre
 
 Prévoyez un espace de **10 à 15 cm** entre la paroi et la fenêtre pour pouvoir ouvrir et aérer.
 
+Pour fixer une barre ou une étagère dans la faïence sans la fendre, voyez [quelle cheville choisir pour le carrelage](/cheville-pour-carrelage/).
+
 ## Les erreurs à éviter
 
 - **Garder une fenêtre en bois** : elle gonflera et pourrira en quelques années
@@ -95,3 +97,5 @@ Si vous tenez à supprimer la fenêtre, vérifiez les obligations réglementaire
 - [Bande d'étanchéité douche Sika](https://www.amazon.fr/s?k=bande+etancheite+douche+sika+mapei&tag=wtr097-21)
 - [Film occultant fenêtre salle de bain](https://www.amazon.fr/s?k=film+occultant+fenetre+salle+bain+depoli&tag=wtr097-21)
 {{< /amazon >}}
+
+Dans une petite salle d'eau, un [WC avec lave-main intégré](/wc-avec-lave-main-avantages-inconvenients/) libère de la place pour la douche.

@@ -31,6 +31,8 @@ C'est la solution la plus efficace. Une cloison avec une partie vitrée laisse p
 ### Isolation phonique
 Le point faible des cloisons vitrées est l'isolation acoustique. Un simple vitrage transmet beaucoup de bruit. Pour deux chambres, optez pour un double vitrage feuilleté (type 44.2) qui offre un affaiblissement acoustique de 35-38 dB, suffisant pour un confort correct.
 
+L'ossature d'une cloison vitrée se monte comme toute cloison en plaques : voir [le double montant placo](/double-montant-placo/) pour les renforts autour de la porte.
+
 ## Solution 2 : la cloison à mi-hauteur
 
 Une cloison qui ne monte pas jusqu'au plafond (1,40 m à 1,80 m de hauteur) sépare visuellement les espaces tout en laissant circuler l'air et la lumière par-dessus.
@@ -77,6 +79,8 @@ Si le mur donnant sur l'extérieur le permet (mur non porteur ou avec renforceme
 
 ### Pour la revente
 Une chambre sans fenêtre ne peut pas être comptée comme chambre dans la surface habitable. C'est un point important si vous envisagez de revendre : deux "chambres" dont une aveugle valent moins qu'une grande chambre unique.
+
+Si diviser ne suffit pas, comparez avec [le prix d'une extension de 20 m²](/prix-extension-maison-20m2/).
 
 ## Notre recommandation
 

@@ -66,6 +66,8 @@ Malgré ces risques, la céramique a des qualités indéniables :
 | Prix moyen | 200-400 euros/ml | 150-350 euros/ml | 150-300 euros/ml | 40-100 euros/ml |
 | Entretien | Très facile | Facile | Facile | Facile |
 
+Si votre cuisine a un sol en [tomette rouge](/couleur-tomette-rouge/), voyez nos associations de couleurs avant de choisir la teinte du plan.
+
 ## Comment minimiser les risques
 
 1. **Choisissez une épaisseur de 20 mm** plutôt que 12 mm

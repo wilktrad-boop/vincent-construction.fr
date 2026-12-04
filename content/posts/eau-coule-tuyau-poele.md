@@ -73,6 +73,8 @@ Du bois brûlé à plus de 20% d'humidité produit des fumées chargées en vape
 | Eau + odeur acide persistante | Condensation chronique, conduit froid |
 | Eau uniquement par mauvais temps | Infiltration pluie |
 
+Sur un poêle à granulés, ces défauts de tirage s'accompagnent souvent d'un message à l'écran : voir les [codes erreur des poêles Superior](/code-erreur-poele-granules-superior/).
+
 ## Les dégâts à ne pas négliger
 
 L'eau dans un conduit de poêle n'est pas anodin :
@@ -105,3 +107,5 @@ Le ramonage annuel (obligatoire légalement) nettoie les dépôts de suies humid
 - [Chapeau anti-refoulement conduit](https://www.amazon.fr/s?k=chapeau+anti+refoulement+conduit+fumee&tag=wtr097-21)
 - [Humidimètre bois](https://www.amazon.fr/s?k=humidimetre+bois&tag=wtr097-21)
 {{< /amazon >}}
+
+Pensez aussi au combustible : un bois humide ou résineux charge les fumées en vapeur, comme nous l'expliquons à propos du [laurier en bois de chauffage](/bois-laurier-chauffage/).

@@ -53,6 +53,8 @@ C'est la technique la plus simple et la plus courante pour les petits coffrages.
 - Moins rigide que le métal pour les grands coffrages
 - Non conforme au DTU pour les cloisons (mais acceptable pour les coffrages)
 
+Pour une ossature métallique plus rigide, voyez [quand et comment doubler les montants](/double-montant-placo/).
+
 ## Méthode 2 : cornières PVC ou alu
 
 Pour les coffrages d'angle (typiquement les tuyaux dans un angle de mur), les cornières sont une solution élégante.
@@ -98,3 +100,5 @@ Pour les angles sortants du coffrage, utilisez des **bandes armées métalliques
 - [Mousse acoustique autocollante pour tuyaux](https://www.amazon.fr/s?k=mousse+acoustique+autocollante+tuyau+canalisation&tag=wtr097-21)
 - [Bande armée métallique cornière à enduire](https://www.amazon.fr/s?k=bande+armee+metallique+corniere+enduire+placo&tag=wtr097-21)
 {{< /amazon >}}
+
+Pour accrocher un objet sur le coffrage, choisissez une [cheville Molly adaptée au BA13](/taille-cheville-molly-ba13/).

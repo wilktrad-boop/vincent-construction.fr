@@ -64,6 +64,8 @@ Les vis de charpente longues (type Spax, HBS, ou ASSY) permettent de fixer une s
 - Risque de fendage si les vis sont trop près du bord
 - Les vis doivent être de qualité charpente (acier traité, filetage partiel)
 
+Une fois les solives fixées, reste à choisir le panneau de plancher : voir [OSB ou aggloméré](/plancher-osb-agglomere/).
+
 ## Méthode 3 : les équerres renforcées
 
 L'équerre de charpente est un compromis entre le sabot (trop visible) et le vissage (moins solide). L'équerre se fixe sous la solive, contre la poutre, et reste peu visible si elle est montée en retrait.
@@ -105,3 +107,5 @@ Pour un bricoleur, les **vis de charpente en biais** sont la solution la plus ac
 - [Équerres renforcées charpente 105x105 (lot de 10)](https://www.amazon.fr/s?k=equerre+renforcee+charpente+105+bois&tag=wtr097-21)
 - [Feutre bitumé pour protection d'about](https://www.amazon.fr/s?k=feutre+bitume+protection+bois+charpente&tag=wtr097-21)
 {{< /amazon >}}
+
+Dans une [maison ancienne](/renovation-maison-ancienne/), vérifiez l'état des abouts encastrés avant toute reprise : ils pourrissent souvent sans se voir.

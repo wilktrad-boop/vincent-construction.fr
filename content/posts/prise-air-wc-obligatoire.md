@@ -55,6 +55,8 @@ C'est la solution la plus simple en rénovation. Le clapet s'ouvre automatiqueme
 
 Un tuyau dédié qui relie la canalisation du WC à la ventilation primaire ou directement à l'extérieur. C'est la solution la plus fiable mais aussi la plus contraignante à installer en rénovation.
 
+Si le clapet doit rester derrière un habillage, prévoyez une trappe d'accès dans le [coffrage en placo](/coffrage-placo-sans-rail/).
+
 ## Décompression WC : où placer le dispositif ?
 
 Le clapet de décompression (ou clapet aérateur) doit être positionné :
@@ -82,3 +84,5 @@ Si vous constatez un ou plusieurs de ces symptômes, un clapet aérateur bien po
 - [Clapet anti-vide DN 50](https://www.amazon.fr/s?k=clapet+anti+vide+50+plomberie&tag=wtr097-21)
 - [Chapeau de ventilation PVC 100](https://www.amazon.fr/s?k=chapeau+ventilation+pvc+100&tag=wtr097-21)
 {{< /amazon >}}
+
+Des bruits dans les tuyaux à l'ouverture d'un robinet relèvent d'une autre cause : voir [bruit de tuyauterie](/bruit-tuyauterie-quand-jouvre-robinet/).

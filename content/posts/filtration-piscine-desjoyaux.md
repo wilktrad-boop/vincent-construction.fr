@@ -22,6 +22,8 @@ Le filtre est un cartouche ou un bloc en mousse (référence **F15** pour les mo
 **Avantages :** installation compacte, pas de local technique, moins de tuyauterie visible.
 **Inconvénients :** accès à la pompe nécessite de baisser le niveau d'eau, maintenance spécifique Desjoyaux.
 
+Pour la durabilité du bassin lui-même, voir [la durée de vie d'une piscine en blocs polystyrène](/piscine-bloc-polystyrene-duree-vie/).
+
 ## Le bloc filtre F15 : remplacement
 
 ### Quand remplacer le bloc F15 ?
@@ -98,3 +100,5 @@ Le puits est un regard maçonné ou en PVC, généralement de 30 à 50 cm de dia
 - [Pompe de relevage vide-cave submersible](https://www.amazon.fr/s?k=pompe+relevage+vide+cave+submersible&tag=wtr097-21)
 - [Kit hivernage piscine hors-sol et enterrée](https://www.amazon.fr/s?k=kit+hivernage+piscine&tag=wtr097-21)
 {{< /amazon >}}
+
+Si la pompe est commandée par un relais ou une horloge, notre guide de [câblage d'un relais Finder](/cablage-relais-finder-24v-220v/) détaille le branchement.

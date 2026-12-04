@@ -29,6 +29,8 @@ La coque en béton armé d'une piscine en blocs polystyrène a une durée de vie
 
 Des fissures peuvent apparaître après 10-15 ans, généralement liées aux mouvements du terrain ou à un défaut de construction initial. Une fissure fine (< 0,3 mm) est souvent inerte et injectable. Une fissure traversante nécessite une expertise.
 
+Le béton de remplissage doit être correctement dosé : voir [le dosage béton à 350 kg/m³](/dosage-beton-350-kg/).
+
 ## Durée de vie des revêtements
 
 C'est le composant qui vieillit le plus vite, et donc celui qui conditionne le coût d'entretien à long terme.
@@ -57,6 +59,8 @@ Le **liner** est le revêtement le plus courant sur les piscines en blocs polyst
 | Volet roulant | 10-20 ans | 2 000-8 000 € |
 | Liner / revêtement | voir tableau ci-dessus | — |
 
+Pour la filtration, voir notre guide d'entretien de la [filtration Desjoyaux](/filtration-piscine-desjoyaux/).
+
 ## Facteurs qui réduisent la durée de vie
 
 ### Mauvais équilibre de l'eau
@@ -70,6 +74,8 @@ Un hivernage insuffisant peut provoquer le gel de l'eau dans les canalisations o
 ### Absence de vidange partielle
 
 L'eau de piscine accumule des impuretés (cyanurique, chloramines) qui ne sont pas éliminées par le traitement. Un apport d'eau neuve régulier (10-20% par an) dilue ces composés.
+
+La plage autour du bassin repose souvent sur une [dalle béton dont l'épaisseur doit être adaptée](/epaisseur-dalle-beton-terrasse/).
 
 ## Coût de possession sur 20 ans
 

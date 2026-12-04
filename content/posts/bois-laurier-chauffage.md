@@ -73,6 +73,8 @@ Pour contextualiser, voici le pouvoir calorifique en kWh par stère sec (volume 
 
 Le laurier sauce se situe dans la moyenne basse des bois durs. Il est acceptable en mélange mais insuffisant comme unique combustible si vous dépendez du bois pour vous chauffer.
 
+Si vous envisagez de passer au bois pour sortir du fioul, comparez les options dans notre guide pour [remplacer une chaudière fioul](/remplacer-chaudiere-fioul/).
+
 ## Séchage indispensable
 
 Comme tous les bois, le laurier brûlé vert ou humide produit :
@@ -83,6 +85,8 @@ Comme tous les bois, le laurier brûlé vert ou humide produit :
 Le laurier a une écorce épaisse qui ralentit le séchage. Comptez **2 ans minimum** après coupe, bois fendu, stocké en extérieur sous abri avec ventilation latérale.
 
 Test d'humidité : un humidimètre doit indiquer moins de 20% pour un bois correct, idéalement 15%.
+
+Un bois trop humide est aussi la première cause d'[eau qui coule dans le tuyau du poêle](/eau-coule-tuyau-poele/).
 
 ## Résumé : quand utiliser le laurier pour se chauffer ?
 

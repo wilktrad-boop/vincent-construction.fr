@@ -41,6 +41,8 @@ Le surbot prolonge le ferraillage des fondations vers le haut. Les aciers en att
 
 La largeur du surbot est généralement identique à celle du mur qu'il supporte. Pour un mur en parpaings de 20 cm, le surbot fera 20 cm de large.
 
+Le surbot repose sur des fondations coulées après le [terrassement](/terrassement-guide-complet/).
+
 ## Ferraillage du surbot
 
 Le ferraillage du surbot est la continuité de celui des fondations :
@@ -72,6 +74,8 @@ Avant la prise complète du béton, réalisez une arase de niveau au mortier sur
 
 ### 5. Décoffrage
 Attendez au moins **48 heures** avant de décoffrer (72 heures par temps froid). Le surbot doit avoir atteint une résistance suffisante pour supporter les charges de la maçonnerie.
+
+Pour le béton, suivez les proportions de notre guide [dosage béton 350 kg/m³](/dosage-beton-350-kg/).
 
 ## Surbot ou parpaings à bancher ?
 

@@ -52,6 +52,8 @@ Soyons honnêtes : un lave-main au-dessus du réservoir de WC, ce n'est pas le s
 ### Incompatible avec certains WC
 Les WC suspendus (avec bâti-support encastré) ne peuvent pas recevoir de lave-main intégré, puisque le réservoir est dans le mur. C'est une solution réservée aux WC posés avec réservoir apparent.
 
+Comme tout WC, il doit être raccordé à une évacuation correctement ventilée : voir [la prise d'air WC](/prise-air-wc-obligatoire/).
+
 ## Pour qui est-ce adapté ?
 
 **Bonne idée pour :**
@@ -65,6 +67,8 @@ Les WC suspendus (avec bâti-support encastré) ne peuvent pas recevoir de lave-
 - Les familles avec jeunes enfants (inconfortable, éclaboussures)
 - Les personnes qui recherchent un confort optimal
 - Les WC assez grands pour accueillir un vrai lave-main
+
+Dans une petite salle d'eau, il se combine bien avec une [douche à l'italienne](/fenetre-douche-italienne/).
 
 ## Prix indicatifs
 

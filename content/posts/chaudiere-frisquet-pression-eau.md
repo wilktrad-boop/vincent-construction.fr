@@ -29,6 +29,8 @@ Au-delà de **2,5 bar**, la soupape de sécurité s'ouvre et évacue de l'eau. A
 - Le voyant ou l'afficheur indique un code de défaut lié à la pression (selon le modèle)
 - Des bruits de bouillonnement ou de claquement dans les radiateurs
 
+Des claquements dans les tuyaux peuvent aussi venir du réseau d'eau sanitaire : voir [bruit de tuyauterie quand on ouvre le robinet](/bruit-tuyauterie-quand-jouvre-robinet/).
+
 ## Causes principales d'une pression trop élevée
 
 ### 1. Vase d'expansion défectueux ou sous-gonflé
@@ -95,3 +97,5 @@ Ces opérations restent accessibles au bricoleur averti pour le vase d'expansion
 - [Vase d'expansion 8L pour chaudière](https://www.amazon.fr/s?k=vase+expansion+8l+chaudiere&tag=wtr097-21)
 - [Robinet de remplissage chaudière](https://www.amazon.fr/s?k=robinet+remplissage+chaudiere&tag=wtr097-21)
 {{< /amazon >}}
+
+Si votre chaudière est au fioul et en fin de vie, voyez aussi [par quoi remplacer une chaudière fioul](/remplacer-chaudiere-fioul/).

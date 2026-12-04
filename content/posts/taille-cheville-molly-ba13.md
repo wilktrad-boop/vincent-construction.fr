@@ -38,6 +38,8 @@ Pour du BA13 simple (12,5 mm d'épaisseur), voici les références à utiliser :
 - [Pince à expansion Molly](https://www.amazon.fr/s?k=pince+expansion+molly&tag=wtr097-21)
 {{< /amazon >}}
 
+Au-delà de la charge admissible, il faut renforcer l'ossature : voir [le double montant placo](/double-montant-placo/).
+
 ## Comment poser une cheville Molly dans du BA13
 
 ### 1. Percer au bon diamètre
@@ -72,6 +74,8 @@ Pour du BA13, les deux fonctionnent. La cheville **autoforeuse** (type Fischer G
 La cheville Molly reste le choix le plus fiable pour des fixations durables et des charges significatives.
 
 > **Voir aussi** : [Chevilles autoforeuses Fischer GK sur Amazon](https://www.amazon.fr/s?k=cheville+autoforeuse+fischer+GK+placo&tag=wtr097-21)
+
+Dans la faïence ou le carrelage, la méthode change : voir [quelle cheville pour le carrelage](/cheville-pour-carrelage/).
 
 ## En résumé
 

@@ -40,6 +40,8 @@ La loi ne fixe pas de distance entre un arbre et votre propre maison sur votre t
 - **Cyprès de Leyland** (haie taillée, max 3-4 m) : 2 à 3 m suffisent
 - **Toujours** éloigner du système de drainage, des fosses septiques et des canalisations enterrées
 
+Avant tout chantier de [terrassement](/terrassement-guide-complet/), repérez les racines des arbres existants.
+
 ## Les racines du cyprès : risque pour les fondations ?
 
 Le cyprès de Provence a un système racinaire **relativement peu agressif** comparé aux peupliers, saules ou platanes. Ses racines sont principalement pivotantes et descendent en profondeur plutôt que de s'étaler latéralement.
@@ -53,6 +55,8 @@ Le cyprès de Provence a un système racinaire **relativement peu agressif** com
 - Fondations superficielles sur sol argileux
 - Distance < 3 m des canalisations PVC ou en grès (les racines peuvent s'y introduire via les joints)
 - Sol argileux sec : les racines cherchent l'humidité vers les canalisations
+
+Si des fissures apparaissent déjà sur la façade, voyez [quand s'inquiéter d'une fissure dans un mur](/fissure-mur-maison/).
 
 ## Variétés recommandées selon la distance
 

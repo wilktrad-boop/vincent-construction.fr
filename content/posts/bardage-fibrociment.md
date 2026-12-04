@@ -2,6 +2,7 @@
 title: "Bardage fibrociment : avantages, pose et prix au m²"
 slug: "bardage-fibrociment"
 date: 2025-10-15
+lastmod: 2026-12-04
 description: "Le bardage fibrociment est une solution durable pour protéger et embellir votre façade. Guide complet : avantages, pose, entretien et tarifs."
 categories: ["Construction"]
 tags: ["bardage", "fibrociment", "façade", "isolation extérieure"]
@@ -51,6 +52,8 @@ Le fibrociment se situe dans le haut de gamme des matériaux de bardage. Le coû
 ### Découpe
 La découpe du fibrociment génère de la poussière de silice. Le port d'un masque FFP3 et la découpe à l'extérieur sont impératifs. Utilisez une scie circulaire avec disque diamant ou des cisailles à fibrociment.
 
+Si le mur support présente des fissures, faites-les diagnostiquer avant de les masquer : notre guide sur les [fissures dans un mur](/fissure-mur-maison/) aide à distinguer le bénin du structurel.
+
 ## Pose du bardage fibrociment
 
 ### Le principe
@@ -70,6 +73,8 @@ Le bardage se pose sur une **ossature bois ou métallique** fixée au mur exista
 - Prévoyez les joints de dilatation conformément aux préconisations du fabricant
 - Le pare-pluie est obligatoire derrière le bardage ventilé
 
+Le bardage se pose souvent à l'occasion d'un [ravalement de façade](/ravalement-facade-guide/) avec isolation par l'extérieur : les deux chantiers se combinent bien.
+
 ## Prix indicatifs
 
 | Poste | Prix au m² |
@@ -81,7 +86,7 @@ Le bardage se pose sur une **ossature bois ou métallique** fixée au mur exista
 | Main-d'oeuvre | 40-70 euros |
 | **Total posé avec ITE** | **100-200 euros** |
 
-Le prix varie selon le type de produit (lame, panneau, ardoise), la finition (peint, teinté masse) et la complexité de la façade (ouvertures, angles, hauteur).
+Ces fourchettes sont celles constatées fin 2026. Le prix varie selon le type de produit (lame, panneau, ardoise), la finition (peint, teinté masse) et la complexité de la façade (ouvertures, angles, hauteur).
 
 ## Notre avis
 

@@ -57,6 +57,8 @@ Les fabricants annoncent une durée de vie de 10 à 20 ans. En pratique, le supp
 
 Les retours d'expérience à long terme (plus de 5 ans) sont encore rares, ce qui rend difficile l'évaluation de la durabilité réelle.
 
+Comme pour un [plan de travail en céramique](/plan-travail-ceramique-danger/), la finesse du matériau le rend sensible aux chocs.
+
 ## Les avantages (pour nuancer)
 
 - **Esthétique unique** : l'aspect de la vraie pierre, avec ses veinages naturels
@@ -75,6 +77,8 @@ Les retours d'expérience à long terme (plus de 5 ans) sont encore rares, ce qu
 | Papier peint imitation pierre | 10-30 euros | Faible | Variable |
 
 Pour un résultat durable, le **parement en pierre reconstituée** ou le **carrelage imitation pierre** offrent un meilleur rapport qualité/prix/durabilité.
+
+Pour un rendu minéral en extérieur, le [bardage fibrociment](/bardage-fibrociment/) vieillit mieux et coûte moins cher au m².
 
 ## Notre avis
 

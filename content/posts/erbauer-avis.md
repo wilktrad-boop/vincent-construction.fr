@@ -39,6 +39,8 @@ Perforateurs, meuleuses 230 mm, scies sur table, raboteuses... Les outils filair
 ### Accessoires et consommables
 Forets, disques, lames de scie, embouts de vissage... La qualité est correcte sans être exceptionnelle. Pour un usage intensif, les consommables de marques spécialisées (Bosch, Diager, Norton) restent supérieurs.
 
+Pour percer proprement dans la faïence avec votre perceuse, voyez [quelle cheville utiliser dans du carrelage](/cheville-pour-carrelage/).
+
 ## Points forts
 
 ### Rapport qualité/prix
@@ -90,3 +92,5 @@ Si vous êtes artisan et que vos outils tournent tous les jours, investissez dan
 - [DeWalt DCD791 - Perceuse visseuse brushless](https://www.amazon.fr/s?k=dewalt+DCD791+perceuse+visseuse+brushless&tag=wtr097-21)
 - [Coffret embouts de vissage professionnel](https://www.amazon.fr/s?k=coffret+embouts+vissage+professionnel&tag=wtr097-21)
 {{< /amazon >}}
+
+Côté jardin, notre guide de [montage du ressort de régulateur Briggs & Stratton](/montage-ressort-regulateur-briggs-stratton/) se fait avec un outillage de base.

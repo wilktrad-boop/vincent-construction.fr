@@ -33,6 +33,8 @@ Au-delà de 2,60 m de hauteur, les montants simples manquent de rigidité. Le DT
 ### Jonction de cloisons en angle ou en T
 Les montants situés aux intersections de cloisons doivent être doublés pour assurer une liaison solide entre les deux parois.
 
+Pour les charges légères, une simple [cheville Molly](/taille-cheville-molly-ba13/) suffit ; au-delà, il faut un renfort dans l'ossature.
+
 ## Comment doubler les montants : la technique
 
 ### Méthode 1 : montants dos à dos
@@ -70,3 +72,5 @@ Pour les cas extrêmes (ballon d'eau chaude de 200 litres, par exemple), aucun m
 - [Vis TRPF pour ossature métallique](https://www.amazon.fr/s?k=vis+TRPF+ossature+metallique+placo&tag=wtr097-21)
 - [Pince à sertir les montants placo](https://www.amazon.fr/s?k=pince+sertir+montant+placo&tag=wtr097-21)
 {{< /amazon >}}
+
+Pour habiller des tuyaux plutôt que porter une charge, voir [le coffrage placo sans rail](/coffrage-placo-sans-rail/).

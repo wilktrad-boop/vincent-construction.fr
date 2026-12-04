@@ -2,6 +2,7 @@
 title: "Chaudière fioul De Dietrich ancienne (1990) : pannes et entretien"
 slug: "chaudiere-fioul-dietrich-ancienne"
 date: 2025-11-11
+lastmod: 2026-12-04
 description: "Chaudière fioul De Dietrich des années 1990 : pannes courantes, pièces de rechange encore disponibles, entretien annuel et quand envisager le remplacement."
 categories: ["Maison"]
 tags: ["chaudière", "De Dietrich", "fioul", "entretien", "chauffage", "panne"]
@@ -35,6 +36,8 @@ Ces modèles, notamment la **DTG 130** et la **DTG F30/F60**, sont encore nombre
 | Vase d'expansion | 10-15 ans | OUI |
 | Circulateur (pompe de chauffage) | 15-20 ans | OUI (Grundfos/Wilo, standards) |
 | Tableau de régulation | 10-20 ans | Parfois difficile, selon modèle |
+
+Pour la pression du circuit de chauffage, les réflexes sont les mêmes que sur une chaudière gaz : voir [pression d'eau trop élevée sur une chaudière](/chaudiere-frisquet-pression-eau/).
 
 ## Pannes courantes sur une DTG ou chaudière fioul De Dietrich ancienne
 
@@ -89,7 +92,11 @@ Coût indicatif : **120 à 180 €** selon la région.
 - Le rendement est < 80% (mesure lors de l'entretien)
 - Vous souhaitez changer d'énergie (pompe à chaleur, gaz, granulés)
 
-**Aides disponibles** : MaPrimeRénov' et l'éco-PTZ peuvent financer le remplacement d'une chaudière fioul par un système plus efficace. Consultez le site de l'ANAH pour les conditions 2024.
+**Bon à savoir** : depuis le 1er juillet 2022, il est interdit d'installer une chaudière fioul neuve. Réparer et entretenir votre De Dietrich reste en revanche autorisé, aussi longtemps qu'elle fonctionne. Le jour où elle lâche, il faudra changer d'énergie.
+
+**Aides disponibles fin 2026** : MaPrimeRénov' par geste finance une pompe à chaleur (jusqu'à 5 000 euros pour une PAC air/eau selon vos revenus) et la dépose de la cuve à fioul (jusqu'à 1 200 euros). Le Coup de pouce Chauffage des CEE et l'éco-PTZ se cumulent avec. Simulez vos droits sur [France Rénov'](https://france-renov.gouv.fr/) : les barèmes 2027 ne sont pas encore publiés.
+
+Les solutions de remplacement, leurs prix et les aides sont détaillés dans notre guide pour [remplacer une chaudière fioul](/remplacer-chaudiere-fioul/).
 
 ## Trouver des pièces pour une DTG ancienne
 

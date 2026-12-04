@@ -121,3 +121,5 @@ Si vous souhaitez allumer une guirlande LED 3 fils sans contrôleur en couleur f
 - [Alimentation 12V 5A pour guirlande LED](https://www.amazon.fr/s?k=alimentation+12v+5a+guirlande+led&tag=wtr097-21)
 - [Multimètre numérique débutant](https://www.amazon.fr/s?k=multimetre+numerique+debutant&tag=wtr097-21)
 {{< /amazon >}}
+
+Pour piloter une installation plus puissante depuis une commande basse tension, voir le [câblage d'un relais Finder 24V/220V](/cablage-relais-finder-24v-220v/).

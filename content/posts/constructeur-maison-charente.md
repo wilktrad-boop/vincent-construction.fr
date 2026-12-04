@@ -2,6 +2,7 @@
 title: "Constructeur maison en Charente : comment bien choisir"
 slug: "constructeur-maison-charente"
 date: 2025-11-02
+lastmod: 2026-12-04
 description: "Guide pour choisir un constructeur de maison individuelle en Charente (16) : critères, garanties, pièges à éviter et étapes du projet."
 categories: ["Construction"]
 tags: ["constructeur", "maison individuelle", "Charente", "construction neuve"]
@@ -63,12 +64,12 @@ La construction d'une maison s'étale sur 8 à 14 mois. Pendant cette période, 
 
 | Type de maison | Prix moyen au m² | Prix total (100 m²) |
 |---------------|-----------------|-------------------|
-| Entrée de gamme (parpaing) | 1 200 - 1 500 euros | 120 000 - 150 000 euros |
-| Milieu de gamme | 1 500 - 1 800 euros | 150 000 - 180 000 euros |
-| Haut de gamme | 1 800 - 2 500 euros | 180 000 - 250 000 euros |
-| Maison bois / ossature bois | 1 600 - 2 200 euros | 160 000 - 220 000 euros |
+| Entrée de gamme (parpaing) | 1 400 - 1 700 euros | 140 000 - 170 000 euros |
+| Milieu de gamme | 1 700 - 2 100 euros | 170 000 - 210 000 euros |
+| Haut de gamme | 2 100 - 2 800 euros | 210 000 - 280 000 euros |
+| Maison bois / ossature bois | 1 800 - 2 400 euros | 180 000 - 240 000 euros |
 
-Ces prix sont hors terrain, hors frais de notaire et hors raccordements aux réseaux.
+Ces fourchettes correspondent aux prix pratiqués fin 2026 pour une maison conforme à la RE 2020, dont les exigences se sont durcies en 2025 (seuil carbone abaissé) : elles sont hors terrain, hors frais de notaire et hors raccordements aux réseaux.
 
 ## Les étapes d'un projet de construction
 
@@ -81,6 +82,8 @@ Ces prix sont hors terrain, hors frais de notaire et hors raccordements aux rés
 7. **Travaux** : terrassement, fondations, élévation, hors d'eau/hors d'air, second oeuvre
 8. **Réception** : visite de livraison avec procès-verbal, liste des réserves éventuelles
 
+Le chantier commence par le [terrassement](/terrassement-guide-complet/), dont le coût dépend beaucoup de l'étude de sol.
+
 ## Les pièges à éviter
 
 - **Le prix trop bas** : un constructeur qui casse les prix rogner sur la qualité ou risque la faillite
@@ -90,3 +93,5 @@ Ces prix sont hors terrain, hors frais de notaire et hors raccordements aux rés
 - **La précipitation** : prenez le temps de comparer, c'est l'investissement d'une vie
 
 > Vous cherchez un constructeur en Charente ? [Demandez un devis gratuit](/devis-gratuit/) pour recevoir des propositions adaptées à votre projet.
+
+Si le budget ne permet pas de construire, [agrandir une maison existante](/prix-extension-maison-20m2/) est souvent l'alternative la plus raisonnable.

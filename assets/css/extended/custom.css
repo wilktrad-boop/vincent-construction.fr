@@ -1047,3 +1047,41 @@ body {
     background: var(--vc-green-pale);
     color: var(--vc-green);
 }
+
+/* Articles liés (bas d'article) */
+.related-posts {
+    margin: 2rem 0 1.5rem;
+    padding: 1.25rem 1.5rem;
+    background: var(--vc-green-pale);
+    border-left: 4px solid var(--vc-green);
+    border-radius: var(--vc-radius-sm);
+}
+.related-posts-title {
+    margin: 0 0 0.6rem;
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    color: var(--vc-green);
+}
+.related-posts ul {
+    margin: 0;
+    padding-left: 1.1rem;
+}
+.related-posts li {
+    margin: 0.35rem 0;
+}
+.related-posts a {
+    color: var(--vc-text);
+    text-decoration: underline;
+    text-decoration-color: var(--vc-green-muted);
+    text-underline-offset: 3px;
+}
+.related-posts a:hover {
+    color: var(--vc-green);
+}
+.dark .related-posts {
+    background: #1f2420;
+}
+.dark .related-posts-title,
+.dark .related-posts a {
+    color: #c8e6c9;
+}

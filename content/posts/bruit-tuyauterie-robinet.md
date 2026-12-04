@@ -59,6 +59,8 @@ Des tuyaux de cuivre ou de PER mal fixés vibrent quand l'eau circule. Le bruit 
 - **Intercaler un isolant** : mousse ou caoutchouc entre le tuyau et le collier pour amortir les vibrations
 - **Vérifier les traversées de mur** : le tuyau ne doit jamais être en contact direct avec la maçonnerie. Utilisez un fourreau isolant
 
+Si les tuyaux passent dans un [coffrage en placo](/coffrage-placo-sans-rail/), prévoyez une trappe de visite pour pouvoir resserrer les colliers plus tard.
+
 ## Cause 3 : robinet défectueux
 
 Un joint de clapet usé ou une cartouche de mitigeur fatiguée peut provoquer des sifflements ou des vibrations.
@@ -78,7 +80,9 @@ Une pression supérieure à 3 bars crée des turbulences dans les canalisations 
 Un manomètre de plomberie (10-15 euros) se visse sur un robinet extérieur ou sur un raccord de machine à laver. La pression idéale se situe entre **1,5 et 3 bars**.
 
 ### Solution
-Installez un **réducteur de pression** réglable sur l'arrivée d'eau principale. Réglez-le entre 2,5 et 3 bars. Au-delà de la suppression des bruits, vous prolongerez la durée de vie de toutes vos robinetteries et joints. Si votre eau est très calcaire, le tartre qui se forme dans les canalisations amplifie les bruits et réduit le débit : un [adoucisseur d'eau](https://adoucisseur-france.eu/) peut résoudre le problème à la source.
+Installez un **réducteur de pression** réglable sur l'arrivée d'eau principale. Réglez-le entre 2,5 et 3 bars. Au-delà de la suppression des bruits, vous prolongerez la durée de vie de toutes vos robinetteries et joints. Si votre eau est très calcaire, le tartre qui se forme dans les canalisations amplifie les bruits et réduit le débit : un [adoucisseur d'eau](https://adoucisseur.info/) peut résoudre le problème à la source.
+
+Côté chauffage, une pression trop haute se traite autrement : voir [chaudière Frisquet : pression d'eau trop élevée](/chaudiere-frisquet-pression-eau/).
 
 ## Quand appeler un plombier ?
 

@@ -41,6 +41,8 @@ Le principe de montage du ressort est identique pour toutes ces séries. Seule l
 - Tournevis plat
 - Photo ou schéma du montage d'origine (prenez une photo avant de démonter)
 
+Pour constituer un outillage de base sans viser le haut de gamme, voyez notre [avis sur la marque Erbauer](/erbauer-avis/).
+
 ## Schéma de montage du ressort de régulateur
 
 Le ressort de régulateur relie **deux points** :
