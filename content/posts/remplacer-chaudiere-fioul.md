@@ -10,8 +10,8 @@ summary: "Une chaudière fioul neuve ne s'installe plus depuis 2022. Voici les s
 ShowToc: true
 TocOpen: true
 cover:
-  image: "/images/chaudiere-dietrich.webp"
-  alt: "Chaufferie avec ancienne chaudière fioul et ballon, avant remplacement"
+  image: "/images/remplacer-chaudiere-fioul.webp"
+  alt: "Pompe à chaleur air/eau contre le mur d'une maison en pierre, ancienne chaudière fioul et cuve dans la chaufferie"
 ---
 
 ## Peut-on remplacer une chaudière fioul par une chaudière fioul ?

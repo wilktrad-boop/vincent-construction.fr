@@ -10,8 +10,8 @@ summary: "Isoler des combles perdus coûte de 20 à 50 € le m² selon la techn
 ShowToc: true
 TocOpen: true
 cover:
-  image: "/images/fixation-solive.webp"
-  alt: "Charpente de combles en bois avant isolation"
+  image: "/images/prix-isolation-combles-perdus.webp"
+  alt: "Isolant soufflé dans des combles perdus, piges de repérage et technicien avec la gaine de soufflage"
 ---
 
 ## Combien coûte l'isolation des combles perdus ?

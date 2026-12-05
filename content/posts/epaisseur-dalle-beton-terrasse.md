@@ -10,8 +10,8 @@ summary: "Une dalle de terrasse piétonne fait 10 à 12 cm, une dalle pour spa o
 ShowToc: true
 TocOpen: true
 cover:
-  image: "/images/dosage-beton-350.webp"
-  alt: "Bétonnière et matériaux pour couler une dalle béton sur chantier"
+  image: "/images/epaisseur-dalle-beton-terrasse.webp"
+  alt: "Dalle béton de terrasse fraîchement coulée dans son coffrage bois, treillis soudé sur cales à côté"
 ---
 
 L'épaisseur d'une dalle de terrasse se choisit d'abord selon ce qu'elle va porter. Mais une dalle épaisse posée sur un sol mal préparé fissurera aussi sûrement qu'une dalle trop fine. Nous détaillons ici l'ensemble : épaisseur, support, armature, joints et pente, avec un exemple de calcul et les prix que nous pratiquons.

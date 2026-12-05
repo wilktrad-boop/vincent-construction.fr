@@ -10,8 +10,8 @@ summary: "Une extension de 20 m² coûte en général entre 34 000 et 62 000 €
 ShowToc: true
 TocOpen: true
 cover:
-  image: "/images/galerie-chantiers.webp"
-  alt: "Maison en travaux d'agrandissement sous échafaudage"
+  image: "/images/prix-extension-maison-20m2.webp"
+  alt: "Extension à toit plat en bardage bois accolée à une maison en pierre"
 ---
 
 Une extension de 20 m², c'est la surface d'une chambre avec salle d'eau ou d'un vrai séjour supplémentaire. C'est aussi le format où le prix au m² est le plus élevé : les postes fixes (fondations, ouverture du mur existant, raccordements, démarches) pèsent lourd sur une petite surface. Voici les chiffres que nous constatons sur nos chantiers et chez nos confrères en 2026.

@@ -10,8 +10,8 @@ summary: "Une fissure de mur n'est pas toujours grave. Largeur, orientation et �
 ShowToc: true
 TocOpen: true
 cover:
-  image: "/images/ravalement-facade.webp"
-  alt: "Façade de maison en cours de ravalement avec échafaudage, reprise des fissures avant enduit"
+  image: "/images/fissure-mur-maison.webp"
+  alt: "Fissure en escalier sur un mur extérieur enduit, avec une jauge de fissure posée en travers"
 ---
 
 Sur chantier comme en visite de diagnostic, nous voyons les mêmes questions revenir : cette fissure est-elle grave, va-t-elle s'agrandir, qui doit payer ? Trois critères suffisent à faire un premier tri : la **largeur**, l'**orientation** et l'**évolution** dans le temps.
