@@ -59,7 +59,7 @@ Avant de traiter la façade, faites diagnostiquer les [fissures](/fissure-mur-ma
 
 ## Prix du ravalement de façade
 
-| Type de ravaux | Prix moyen au m² |
+| Type de travaux | Prix moyen au m² |
 |---------------|-----------------|
 | Nettoyage simple | 10-30 euros |
 | Peinture de façade | 20-45 euros |

@@ -32,8 +32,9 @@ buildExpired = false
   DateFormat = "2 January 2006"
 
   [params.homeInfoParams]
-    Title = "Vincent Construction"
-    Content = "Conseils pratiques et guides techniques pour vos projets de construction, rénovation et aménagement. Des réponses claires pour réussir vos travaux."
+    Title = "Réussir ses travaux, du terrassement aux finitions"
+    # %d = nombre de guides, calculé automatiquement
+    Content = "Vincent Construction réunit %d guides pratiques : étapes de chantier, prix au m² et erreurs à éviter."
 
   [[params.socialIcons]]
     name = "email"

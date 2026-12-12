@@ -1,21 +1,29 @@
+{{- /* Hero : scene de chantier plein cadre, textes dans hugo.toml (homeInfoParams) */ -}}
 {{- with site.Params.homeInfoParams }}
-<article class="first-entry home-info">
-    <header class="entry-header">
-        <h1>{{ .Title | markdownify }}</h1>
-    </header>
-    <div class="entry-content">
-        {{ .Content | markdownify }}
+{{- $guides := len (where site.RegularPages "Type" "in" site.Params.mainSections) }}
+<section class="home-hero" aria-labelledby="home-hero-title">
+    <picture class="home-hero-media">
+        <source media="(max-width: 768px)" srcset="{{ "images/hero-maison-renovation-mobile.webp" | relURL }}" width="1080" height="695">
+        <img src="{{ "images/hero-maison-renovation.webp" | relURL }}" width="2560" height="883" fetchpriority="high" decoding="async"
+            alt="Maison en pierre en cours de rénovation, échafaudage en façade et charpente neuve en attente de tuiles">
+    </picture>
+    <div class="home-hero-inner">
+        <div class="home-hero-text">
+            <h1 id="home-hero-title">{{ .Title }}</h1>
+            <p>{{ printf .Content $guides }}</p>
+            <div class="home-hero-actions">
+                <a class="home-hero-btn home-hero-btn-primary" href="#guides">Voir les guides</a>
+                <a class="home-hero-btn home-hero-btn-secondary" href="{{ "/devis-gratuit/" | relURL }}">Demander un devis</a>
+            </div>
+        </div>
     </div>
-    <footer class="entry-footer">
-        {{ partial "social_icons.html" (dict "align" site.Params.homeInfoParams.AlignSocialIconsTo) }}
-    </footer>
-</article>
-{{- end -}}
+</section>
+{{- end }}
 
 {{- /* Categories Section */ -}}
 {{ $categories := site.Taxonomies.categories }}
 {{ if $categories }}
-<div class="home-categories">
+<div class="home-categories" id="guides">
     <h2 class="home-categories-title">Parcourir par catégorie</h2>
     <div class="home-categories-grid">
         {{ range $name, $taxonomy := $categories }}
