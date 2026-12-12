@@ -23,7 +23,7 @@ L'ensemble du contenu de ce site (textes, images, graphismes, logo) est protég�
 
 ## Données personnelles
 
-Les seules données personnelles collectées sont celles que vous saisissez dans le formulaire de [demande de devis](/devis-gratuit/) ; elles servent uniquement à vous répondre. Le détail figure dans notre [politique de confidentialité](/politique-de-confidentialite/). La mesure d'audience est anonyme et n'utilise aucun cookie publicitaire.
+Le formulaire de [demande de devis](/devis-gratuit/) est opéré par notre partenaire ViteUnDevis.com, qui collecte directement les données saisies et les transmet à des professionnels de votre secteur. Vincent Construction peut percevoir une commission sur ces demandes. Le détail figure dans notre [politique de confidentialité](/politique-de-confidentialite/). La mesure d'audience est anonyme et n'utilise aucun cookie publicitaire.
 
 ## Liens affiliés
 

@@ -992,115 +992,56 @@ body {
     border-color: #55565c;
 }
 
-/* --- Devis Form --- */
-.devis-form-container {
-    background: var(--vc-bg-card);
-    border: 2px solid var(--vc-green-muted);
-    border-radius: var(--vc-radius);
-    padding: 2rem 2.5rem;
-    margin: 2rem 0;
-    box-shadow: var(--vc-shadow-md);
-}
-
-.devis-form .form-group {
-    margin-bottom: 1.5rem;
-}
-
-.devis-form label {
-    display: block;
-    font-weight: 600;
-    font-size: 0.92rem;
-    color: var(--vc-text);
-    margin-bottom: 0.4rem;
-}
-
-.devis-form input,
-.devis-form select,
-.devis-form textarea {
-    width: 100%;
-    padding: 12px 16px;
-    border: 1.5px solid var(--vc-border);
-    border-radius: var(--vc-radius-sm);
-    font-family: var(--font-body);
-    font-size: 0.95rem;
-    color: var(--vc-text);
+/* --- Formulaire ViteUnDevis ---
+   Le widget apporte son propre style, prevu pour un fond clair : la carte reste claire en mode sombre. */
+.vud-card {
+    margin: 32px 0;
+    padding: 32px;
     background: #fff;
-    transition: border-color 0.2s, box-shadow 0.2s;
-    box-sizing: border-box;
+    border: 1px solid var(--vc-border);
+    border-radius: var(--vc-radius);
+    color: #1e1e1e;
+    color-scheme: light;
 }
 
-.devis-form input:focus,
-.devis-form select:focus,
-.devis-form textarea:focus {
-    outline: none;
-    border-color: var(--vc-green-light);
-    box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.15);
+.vud-widget {
+    min-height: 320px;
 }
 
-.devis-form input::placeholder,
-.devis-form textarea::placeholder {
-    color: #9ca3af;
+/* Empeche les puces, marges et traits des articles de deborder dans le widget */
+.post-content .vud-widget ul,
+.post-content .vud-widget li {
+    margin: 0;
+    padding: 0;
+    list-style: none;
 }
 
-.devis-form textarea {
-    resize: vertical;
-    min-height: 120px;
+.post-content .vud-widget li::before,
+.post-content .vud-widget li::marker {
+    content: none;
 }
 
-.devis-form select {
-    cursor: pointer;
-    appearance: none;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%236b7280' stroke-width='2' fill='none'/%3E%3C/svg%3E");
-    background-repeat: no-repeat;
-    background-position: right 16px center;
-    padding-right: 40px;
+.post-content .vud-widget img {
+    margin: 0;
+    border-radius: 0;
 }
 
-.form-submit {
-    display: block;
-    width: 100%;
-    padding: 14px 24px;
-    background: linear-gradient(135deg, #1b5e20, #2e7d32);
-    color: #fff;
-    border: none;
-    border-radius: var(--vc-radius-sm);
-    font-family: var(--font-body);
-    font-size: 1.05rem;
-    font-weight: 700;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    letter-spacing: 0.02em;
+.post-content .vud-notice a {
+    color: #1b5e20;
+    text-decoration: underline;
+    box-shadow: none;
 }
 
-.form-submit:hover {
-    background: linear-gradient(135deg, #2e7d32, #1b5e20);
-    transform: translateY(-2px);
-    box-shadow: var(--vc-shadow-md);
-}
-
-.form-notice {
-    margin-top: 1rem;
-    font-size: 0.8rem;
-    color: var(--vc-text-muted);
-    text-align: center;
-}
-
-[data-theme="dark"] .devis-form-container {
-    background: var(--vc-bg-card);
-    border-color: #37383c;
-}
-
-[data-theme="dark"] .devis-form input,
-[data-theme="dark"] .devis-form select,
-[data-theme="dark"] .devis-form textarea {
-    background: #1d1e20;
-    border-color: #37383c;
-    color: #f3f4f6;
+.post-content .vud-notice {
+    margin: 16px 0 0;
+    font-size: 13px;
+    line-height: 20px;
+    color: #5b616b;
 }
 
 @media (max-width: 768px) {
-    .devis-form-container {
-        padding: 1.5rem 1.25rem;
+    .vud-card {
+        padding: 20px 16px;
     }
 }
 

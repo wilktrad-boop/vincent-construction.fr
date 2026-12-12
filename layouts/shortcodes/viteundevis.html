@@ -1,0 +1,27 @@
+{{- /*
+Formulaire de devis ViteUnDevis (marque blanche JS, partenaire 2433).
+Usage dans un article : shortcode viteundevis, avec ref="nom-de-la-page".
+
+Code généré dans l'espace affilié : « Marque blanche complète, toutes catégories » (catégorie 0).
+- ref : code de suivi par page, visible dans les statistiques de l'espace affilié.
+- Un seul widget par page (l'id du conteneur est imposé par le script).
+- Les demandes doivent rester exclusives à ViteUnDevis : pas d'autre formulaire, pas de copie vers un tiers.
+*/ -}}
+<div class="vud-card">
+<div id="v07ecdf6a92d" class="vud-widget" referer_code="{{ .Get "ref" | default "site" }}"></div>
+<noscript><p>Le formulaire de devis a besoin de JavaScript pour s'afficher.</p></noscript>
+<p class="vud-notice">Formulaire opéré par notre partenaire <a href="https://www.viteundevis.com/societe/confidentialite.php" target="_blank" rel="noopener nofollow">ViteUnDevis.com</a>, qui transmet votre demande à des professionnels de votre secteur. <a href="{{ "/politique-de-confidentialite/" | relURL }}">Politique de confidentialité</a></p>
+</div>
+<script>
+window.vud_partenaire_id = '2433';
+window.vud_categorie_id = '0';
+window.vud_on_devis_sent = function () {
+  if (window.rybbit) window.rybbit.event('devis_envoye', { page: location.pathname });
+};
+(function () {
+  var s = document.createElement('script');
+  s.src = 'https://www.viteundevis.com/07ecdf6a92/2433/0/';
+  s.async = true;
+  document.body.appendChild(s);
+})();
+</script>

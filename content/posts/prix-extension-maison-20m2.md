@@ -116,4 +116,4 @@ En zone urbaine d'une commune dotée d'un PLU, une déclaration préalable suffi
 
 ### Comment obtenir un chiffrage précis ?
 
-Avec un plan, même à main levée, et des photos du mur de raccordement, un artisan peut établir une première estimation. Vous pouvez nous transmettre votre projet via notre page de [devis gratuit](/devis-gratuit/).
+Avec un plan, même à main levée, et des photos du mur de raccordement, un artisan peut établir une première estimation. Vous pouvez décrire votre projet sur notre page de [devis gratuit](/devis-gratuit/) pour recevoir des propositions de professionnels.

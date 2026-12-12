@@ -100,7 +100,7 @@ Fait à la bétonnière, ce volume représente environ 27 sacs de ciment de 35 k
 | Terrassement et évacuation des terres (en plus) | 15 à 40 €/m² |
 | Autoconstruction, matériaux seuls (12 cm) | 30 à 45 €/m² |
 
-En autoconstruction, le poste principal reste le béton : comptez 150 à 200 €/m³ livré en toupie, plus un éventuel forfait pompe si le camion ne peut pas approcher. Pour notre terrasse de 20 m², le budget matériaux tourne autour de 700 à 900 €, location de plaque vibrante comprise. Pour une estimation fournie-posée, vous pouvez nous envoyer vos dimensions via notre page de [devis gratuit](/devis-gratuit/).
+En autoconstruction, le poste principal reste le béton : comptez 150 à 200 €/m³ livré en toupie, plus un éventuel forfait pompe si le camion ne peut pas approcher. Pour notre terrasse de 20 m², le budget matériaux tourne autour de 700 à 900 €, location de plaque vibrante comprise. Pour une estimation fournie-posée, indiquez vos dimensions sur notre page de [devis gratuit](/devis-gratuit/) : des professionnels de votre secteur vous répondront.
 
 {{< amazon >}}
 - [Film polyane 150 microns pour dalle](https://www.amazon.fr/s?k=film+polyane+150+microns+dalle&tag=wtr097-21)
