@@ -101,7 +101,7 @@ Pendant les 7 premiers jours, maintenez le béton humide (arrosage, bâche) pour
 Ne circulez pas sur une dalle avant 48 heures minimum, et attendez 28 jours pour les charges lourdes.
 
 {{< amazon >}}
-- [Bétonnière électrique 160L](https://www.amazon.fr/s?k=betonniere+electrique+160+litres&tag=wtr097-21)
-- [Seau de maçon gradué 10L (lot)](https://www.amazon.fr/s?k=seau+macon+gradue+10+litres+lot&tag=wtr097-21)
-- [Truelle et taloche de maçon](https://www.amazon.fr/s?k=truelle+taloche+macon+professionnel&tag=wtr097-21)
+- [Bétonnière électrique 160L](https://www.amazon.fr/s?k=betonniere+electrique+160+litres&tag=vincentc01-21)
+- [Seau de maçon gradué 10L (lot)](https://www.amazon.fr/s?k=seau+macon+gradue+10+litres+lot&tag=vincentc01-21)
+- [Truelle et taloche de maçon](https://www.amazon.fr/s?k=truelle+taloche+macon+professionnel&tag=vincentc01-21)
 {{< /amazon >}}

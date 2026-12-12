@@ -97,7 +97,7 @@ Un bois trop humide est aussi la première cause d'[eau qui coule dans le tuyau 
 Si vous avez un laurier à couper dans votre jardin, les bûches de diamètre > 8 cm méritent d'être stockées et séchées. En dessous, les branchages allument bien le feu mais brûlent trop vite pour chauffer efficacement.
 
 {{< amazon >}}
-- [Humidimètre bois numérique](https://www.amazon.fr/s?k=humidimetre+bois+numerique&tag=wtr097-21)
-- [Filet de rangement pour bûches](https://www.amazon.fr/s?k=filet+rangement+buches+bois&tag=wtr097-21)
-- [Hache à fendre le bois](https://www.amazon.fr/s?k=hache+a+fendre+bois&tag=wtr097-21)
+- [Humidimètre bois numérique](https://www.amazon.fr/s?k=humidimetre+bois+numerique&tag=vincentc01-21)
+- [Filet de rangement pour bûches](https://www.amazon.fr/s?k=filet+rangement+buches+bois&tag=vincentc01-21)
+- [Hache à fendre le bois](https://www.amazon.fr/s?k=hache+a+fendre+bois&tag=vincentc01-21)
 {{< /amazon >}}

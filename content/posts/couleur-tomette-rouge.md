@@ -102,7 +102,7 @@ Notez que l'état d'entretien de vos tomettes influe sur leur couleur apparente 
 Un traitement à l'huile de lin ou à la cire changera votre perception de la couleur des murs associée. Traitez d'abord le sol, puis choisissez votre couleur murale.
 
 {{< amazon >}}
-- [Cire d'entretien pour tomettes et terre cuite](https://www.amazon.fr/s?k=cire+entretien+tomette+terre+cuite&tag=wtr097-21)
-- [Nuancier peinture intérieure](https://www.amazon.fr/s?k=nuancier+peinture+interieure&tag=wtr097-21)
-- [Nettoyant dégraissant carrelage ancienne tomette](https://www.amazon.fr/s?k=nettoyant+tomette+terre+cuite&tag=wtr097-21)
+- [Cire d'entretien pour tomettes et terre cuite](https://www.amazon.fr/s?k=cire+entretien+tomette+terre+cuite&tag=vincentc01-21)
+- [Nuancier peinture intérieure](https://www.amazon.fr/s?k=nuancier+peinture+interieure&tag=vincentc01-21)
+- [Nettoyant dégraissant carrelage ancienne tomette](https://www.amazon.fr/s?k=nettoyant+tomette+terre+cuite&tag=vincentc01-21)
 {{< /amazon >}}

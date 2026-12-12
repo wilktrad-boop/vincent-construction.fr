@@ -90,7 +90,7 @@ Dans une salle de bain, ne percez jamais dans la zone d'étanchéité d'une [dou
 - **Perçage près d'un joint** : zone de fragilité, garder une marge de 2 cm minimum
 
 {{< amazon >}}
-- [Foret diamant pour carrelage et grès cérame](https://www.amazon.fr/s?k=foret+diamant+carrelage+gres+cerame&tag=wtr097-21)
-- [Chevilles nylon universelles S6 (boîte 100)](https://www.amazon.fr/s?k=chevilles+nylon+s6+boite+100&tag=wtr097-21)
-- [Chevilles à ailettes Molly M6](https://www.amazon.fr/s?k=chevilles+ailettes+molly+m6&tag=wtr097-21)
+- [Foret diamant pour carrelage et grès cérame](https://www.amazon.fr/s?k=foret+diamant+carrelage+gres+cerame&tag=vincentc01-21)
+- [Chevilles nylon universelles S6 (boîte 100)](https://www.amazon.fr/s?k=chevilles+nylon+s6+boite+100&tag=vincentc01-21)
+- [Chevilles à ailettes Molly M6](https://www.amazon.fr/s?k=chevilles+ailettes+molly+m6&tag=vincentc01-21)
 {{< /amazon >}}

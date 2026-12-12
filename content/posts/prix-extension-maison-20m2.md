@@ -99,9 +99,9 @@ Exemple pour 20 m² hors Île-de-France, avec un taux communal de 3 % et départ
 L'application de l'abattement dépend de la surface déjà existante : faites la simulation sur impots.gouv.fr. La déclaration se fait dans les 90 jours suivant l'achèvement des travaux, dans l'espace « Gérer mes biens immobiliers ». S'y ajoute la taxe d'archéologie préventive, d'un montant faible.
 
 {{< amazon >}}
-- [Télémètre laser 50 m](https://www.amazon.fr/s?k=telemetre+laser+50m&tag=wtr097-21)
-- [Niveau laser croix autonivelant](https://www.amazon.fr/s?k=niveau+laser+croix+autonivelant&tag=wtr097-21)
-- [Livre plans et permis de construire maison](https://www.amazon.fr/s?k=livre+permis+de+construire+plans+maison&tag=wtr097-21)
+- [Télémètre laser 50 m](https://www.amazon.fr/s?k=telemetre+laser+50m&tag=vincentc01-21)
+- [Niveau laser croix autonivelant](https://www.amazon.fr/s?k=niveau+laser+croix+autonivelant&tag=vincentc01-21)
+- [Livre plans et permis de construire maison](https://www.amazon.fr/s?k=livre+permis+de+construire+plans+maison&tag=vincentc01-21)
 {{< /amazon >}}
 
 ## FAQ

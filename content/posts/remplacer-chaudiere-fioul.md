@@ -110,9 +110,9 @@ Faites baisser le niveau de fioul avant la bascule. MaPrimeRénov' finance la d�
 Si votre maison est classée E, F ou G, regardez aussi la rénovation d'ampleur : elle impose au moins deux gestes d'isolation, et les [combles perdus](/prix-isolation-combles-perdus/) sont souvent le plus rentable des deux. Pour chiffrer votre projet, [demandez un devis gratuit](/devis-gratuit/).
 
 {{< amazon >}}
-- [Détecteur de monoxyde de carbone](https://www.amazon.fr/s?k=detecteur+monoxyde+de+carbone&tag=wtr097-21)
-- [Thermostat d'ambiance programmable sans fil](https://www.amazon.fr/s?k=thermostat+ambiance+programmable+sans+fil&tag=wtr097-21)
-- [Jauge électronique pour cuve à fioul](https://www.amazon.fr/s?k=jauge+electronique+cuve+fioul&tag=wtr097-21)
+- [Détecteur de monoxyde de carbone](https://www.amazon.fr/s?k=detecteur+monoxyde+de+carbone&tag=vincentc01-21)
+- [Thermostat d'ambiance programmable sans fil](https://www.amazon.fr/s?k=thermostat+ambiance+programmable+sans+fil&tag=vincentc01-21)
+- [Jauge électronique pour cuve à fioul](https://www.amazon.fr/s?k=jauge+electronique+cuve+fioul&tag=vincentc01-21)
 {{< /amazon >}}
 
 ## FAQ

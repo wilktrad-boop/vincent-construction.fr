@@ -103,9 +103,9 @@ Cette technique est réservée aux charpentiers confirmés. Elle est idéale pou
 Pour un bricoleur, les **vis de charpente en biais** sont la solution la plus accessible. Pour un résultat esthétique en rénovation, l'**encastrement** reste indétrônable.
 
 {{< amazon >}}
-- [Vis de charpente SPAX 8x200 mm (lot de 50)](https://www.amazon.fr/s?k=vis+charpente+spax+8x200+bois&tag=wtr097-21)
-- [Équerres renforcées charpente 105x105 (lot de 10)](https://www.amazon.fr/s?k=equerre+renforcee+charpente+105+bois&tag=wtr097-21)
-- [Feutre bitumé pour protection d'about](https://www.amazon.fr/s?k=feutre+bitume+protection+bois+charpente&tag=wtr097-21)
+- [Vis de charpente SPAX 8x200 mm (lot de 50)](https://www.amazon.fr/s?k=vis+charpente+spax+8x200+bois&tag=vincentc01-21)
+- [Équerres renforcées charpente 105x105 (lot de 10)](https://www.amazon.fr/s?k=equerre+renforcee+charpente+105+bois&tag=vincentc01-21)
+- [Feutre bitumé pour protection d'about](https://www.amazon.fr/s?k=feutre+bitume+protection+bois+charpente&tag=vincentc01-21)
 {{< /amazon >}}
 
 Dans une [maison ancienne](/renovation-maison-ancienne/), vérifiez l'état des abouts encastrés avant toute reprise : ils pourrissent souvent sans se voir.

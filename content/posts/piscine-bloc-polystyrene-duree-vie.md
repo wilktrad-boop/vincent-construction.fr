@@ -96,7 +96,7 @@ Pour une piscine de 8x4 m en blocs polystyrène, les coûts d'entretien courants
 - **La piscine "dure" 40 ans**, mais son coût d'exploitation est continu
 
 {{< amazon >}}
-- [Kit d'analyse eau piscine (pH, chlore, TAC)](https://www.amazon.fr/s?k=kit+analyse+eau+piscine+ph+chlore+tac&tag=wtr097-21)
-- [Produit hivernage piscine](https://www.amazon.fr/s?k=produit+hivernage+piscine&tag=wtr097-21)
-- [Pompe de filtration piscine](https://www.amazon.fr/s?k=pompe+filtration+piscine&tag=wtr097-21)
+- [Kit d'analyse eau piscine (pH, chlore, TAC)](https://www.amazon.fr/s?k=kit+analyse+eau+piscine+ph+chlore+tac&tag=vincentc01-21)
+- [Produit hivernage piscine](https://www.amazon.fr/s?k=produit+hivernage+piscine&tag=vincentc01-21)
+- [Pompe de filtration piscine](https://www.amazon.fr/s?k=pompe+filtration+piscine&tag=vincentc01-21)
 {{< /amazon >}}

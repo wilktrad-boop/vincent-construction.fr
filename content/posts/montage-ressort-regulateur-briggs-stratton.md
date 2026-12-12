@@ -102,7 +102,7 @@ Au démarrage :
 Si le ressort est cassé ou trop détendu, le remplacement s'impose. Notez le numéro de modèle du moteur (ex : 12A802-0163-B1) sur l'étiquette et cherchez la référence pièce sur le site Briggs & Stratton ou chez un revendeur agréé. Le ressort coûte généralement moins de 5 €.
 
 {{< amazon >}}
-- [Kit entretien moteur Briggs & Stratton](https://www.amazon.fr/s?k=kit+entretien+moteur+briggs+stratton&tag=wtr097-21)
-- [Pince à bec fin pour mécanique](https://www.amazon.fr/s?k=pince+bec+fin+mecanique&tag=wtr097-21)
-- [Manuel de réparation Briggs & Stratton](https://www.amazon.fr/s?k=manuel+reparation+briggs+stratton&tag=wtr097-21)
+- [Kit entretien moteur Briggs & Stratton](https://www.amazon.fr/s?k=kit+entretien+moteur+briggs+stratton&tag=vincentc01-21)
+- [Pince à bec fin pour mécanique](https://www.amazon.fr/s?k=pince+bec+fin+mecanique&tag=vincentc01-21)
+- [Manuel de réparation Briggs & Stratton](https://www.amazon.fr/s?k=manuel+reparation+briggs+stratton&tag=vincentc01-21)
 {{< /amazon >}}

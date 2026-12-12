@@ -33,9 +33,9 @@ Pour du BA13 simple (12,5 mm d'épaisseur), voici les références à utiliser :
 **La référence la plus courante** pour du BA13 est la **M4 x 33** pour les charges légères et la **M5 x 36** pour les charges moyennes.
 
 {{< amazon >}}
-- [Lot de chevilles Molly M4 x 33 (BA13)](https://www.amazon.fr/s?k=cheville+molly+M4+BA13&tag=wtr097-21)
-- [Lot de chevilles Molly M5 x 36](https://www.amazon.fr/s?k=cheville+molly+M5+placo&tag=wtr097-21)
-- [Pince à expansion Molly](https://www.amazon.fr/s?k=pince+expansion+molly&tag=wtr097-21)
+- [Lot de chevilles Molly M4 x 33 (BA13)](https://www.amazon.fr/s?k=cheville+molly+M4+BA13&tag=vincentc01-21)
+- [Lot de chevilles Molly M5 x 36](https://www.amazon.fr/s?k=cheville+molly+M5+placo&tag=vincentc01-21)
+- [Pince à expansion Molly](https://www.amazon.fr/s?k=pince+expansion+molly&tag=vincentc01-21)
 {{< /amazon >}}
 
 Au-delà de la charge admissible, il faut renforcer l'ossature : voir [le double montant placo](/double-montant-placo/).
@@ -73,7 +73,7 @@ Pour du BA13, les deux fonctionnent. La cheville **autoforeuse** (type Fischer G
 
 La cheville Molly reste le choix le plus fiable pour des fixations durables et des charges significatives.
 
-> **Voir aussi** : [Chevilles autoforeuses Fischer GK sur Amazon](https://www.amazon.fr/s?k=cheville+autoforeuse+fischer+GK+placo&tag=wtr097-21)
+> **Voir aussi** : [Chevilles autoforeuses Fischer GK sur Amazon](https://www.amazon.fr/s?k=cheville+autoforeuse+fischer+GK+placo&tag=vincentc01-21)
 
 Dans la faïence ou le carrelage, la méthode change : voir [quelle cheville pour le carrelage](/cheville-pour-carrelage/).
 

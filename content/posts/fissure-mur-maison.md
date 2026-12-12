@@ -105,9 +105,9 @@ La réparation dépend de la cause : reboucher une fissure active ne sert à rie
 En façade, les fissures fines se traitent idéalement au moment d'un [ravalement de façade](/ravalement-facade-guide/), avec un revêtement d'imperméabilité (classe I1 à I4 selon la largeur des fissures) qui pontera les mouvements résiduels.
 
 {{< amazon >}}
-- [Jauge de fissure (fissuromètre) graduée](https://www.amazon.fr/s?k=jauge+fissure+fissurometre&tag=wtr097-21)
-- [Mastic acrylique pour fissures de façade](https://www.amazon.fr/s?k=mastic+acrylique+fissure+facade&tag=wtr097-21)
-- [Toile de verre anti-fissures pour murs](https://www.amazon.fr/s?k=toile+de+verre+anti+fissure+mur&tag=wtr097-21)
+- [Jauge de fissure (fissuromètre) graduée](https://www.amazon.fr/s?k=jauge+fissure+fissurometre&tag=vincentc01-21)
+- [Mastic acrylique pour fissures de façade](https://www.amazon.fr/s?k=mastic+acrylique+fissure+facade&tag=vincentc01-21)
+- [Toile de verre anti-fissures pour murs](https://www.amazon.fr/s?k=toile+de+verre+anti+fissure+mur&tag=vincentc01-21)
 {{< /amazon >}}
 
 ## FAQ

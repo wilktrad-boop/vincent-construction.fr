@@ -107,7 +107,7 @@ Le cyprès de Provence peut être atteint par le **chancre du cyprès** (*Seirid
 Préférez des variétés résistantes comme **'Bolgheri'** ou **'Pyramidalis'** dans les régions où la maladie est présente (Sud-Est).
 
 {{< amazon >}}
-- [Cyprès de Provence en pot (plant)](https://www.amazon.fr/s?k=cypres+provence+plant+pot&tag=wtr097-21)
-- [Tuteur bambou pour arbres](https://www.amazon.fr/s?k=tuteur+bambou+arbre&tag=wtr097-21)
-- [Compost plantation arbres arbustes](https://www.amazon.fr/s?k=compost+plantation+arbres+arbustes&tag=wtr097-21)
+- [Cyprès de Provence en pot (plant)](https://www.amazon.fr/s?k=cypres+provence+plant+pot&tag=vincentc01-21)
+- [Tuteur bambou pour arbres](https://www.amazon.fr/s?k=tuteur+bambou+arbre&tag=vincentc01-21)
+- [Compost plantation arbres arbustes](https://www.amazon.fr/s?k=compost+plantation+arbres+arbustes&tag=vincentc01-21)
 {{< /amazon >}}

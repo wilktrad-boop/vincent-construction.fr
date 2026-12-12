@@ -107,7 +107,7 @@ Les solutions de remplacement, leurs prix et les aides sont détaillés dans not
 Notez le **numéro de série complet** de la chaudière (plaque sur le corps) et le **numéro de brûleur** avant de commander une pièce.
 
 {{< amazon >}}
-- [Gicleur fioul Danfoss 0.65 GPH 60° H](https://www.amazon.fr/s?k=gicleur+fioul+danfoss+0.65+60+H&tag=wtr097-21)
-- [Électrode d'allumage brûleur fioul universelle](https://www.amazon.fr/s?k=electrode+allumage+bruleur+fioul&tag=wtr097-21)
-- [Filtre à fioul domestique](https://www.amazon.fr/s?k=filtre+fioul+domestique&tag=wtr097-21)
+- [Gicleur fioul Danfoss 0.65 GPH 60° H](https://www.amazon.fr/s?k=gicleur+fioul+danfoss+0.65+60+H&tag=vincentc01-21)
+- [Électrode d'allumage brûleur fioul universelle](https://www.amazon.fr/s?k=electrode+allumage+bruleur+fioul&tag=vincentc01-21)
+- [Filtre à fioul domestique](https://www.amazon.fr/s?k=filtre+fioul+domestique&tag=vincentc01-21)
 {{< /amazon >}}

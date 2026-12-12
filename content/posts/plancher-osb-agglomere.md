@@ -96,7 +96,7 @@ Les panneaux reposent sur des solives solidement fixées : voir [la fixation de 
 Pour un plancher, **l'OSB 3 est le choix par défaut** : plus résistant, mieux adapté à l'humidité, et à peine plus cher que l'aggloméré hydrofuge. L'aggloméré reste pertinent pour les applications intérieures sèches à budget serré, comme un doublage de plafond ou un plancher de chambre en étage sec.
 
 {{< amazon >}}
-- [Vis à bois pour OSB 4x45mm (boîte 200)](https://www.amazon.fr/s?k=vis+bois+osb+4x45+boite&tag=wtr097-21)
-- [Colle à parquet pour panneaux](https://www.amazon.fr/s?k=colle+parquet+panneau+osb&tag=wtr097-21)
-- [Scie circulaire plongeante](https://www.amazon.fr/s?k=scie+circulaire+plongeante&tag=wtr097-21)
+- [Vis à bois pour OSB 4x45mm (boîte 200)](https://www.amazon.fr/s?k=vis+bois+osb+4x45+boite&tag=vincentc01-21)
+- [Colle à parquet pour panneaux](https://www.amazon.fr/s?k=colle+parquet+panneau+osb&tag=vincentc01-21)
+- [Scie circulaire plongeante](https://www.amazon.fr/s?k=scie+circulaire+plongeante&tag=vincentc01-21)
 {{< /amazon >}}

@@ -101,9 +101,9 @@ Refusez un devis qui n'indique pas la surface, le produit, l'épaisseur, la rés
 Pour un chiffrage sur votre maison, [demandez un devis gratuit](/devis-gratuit/).
 
 {{< amazon >}}
-- [Capot de protection pour spot encastré](https://www.amazon.fr/s?k=capot+protection+spot+encastre+isolation&tag=wtr097-21)
-- [Rouleau laine de verre pour combles](https://www.amazon.fr/s?k=rouleau+laine+de+verre+combles&tag=wtr097-21)
-- [Combinaison jetable et masque FFP2 pour isolation](https://www.amazon.fr/s?k=combinaison+jetable+masque+ffp2+isolation&tag=wtr097-21)
+- [Capot de protection pour spot encastré](https://www.amazon.fr/s?k=capot+protection+spot+encastre+isolation&tag=vincentc01-21)
+- [Rouleau laine de verre pour combles](https://www.amazon.fr/s?k=rouleau+laine+de+verre+combles&tag=vincentc01-21)
+- [Combinaison jetable et masque FFP2 pour isolation](https://www.amazon.fr/s?k=combinaison+jetable+masque+ffp2+isolation&tag=vincentc01-21)
 {{< /amazon >}}
 
 ## FAQ

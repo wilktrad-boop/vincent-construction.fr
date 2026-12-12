@@ -86,7 +86,7 @@ D'autres organismes peuvent ressembler à des vers dans les toilettes :
 Dans tous les cas, le traitement est similaire : nettoyage mécanique des canalisations, suppression des dépôts organiques et maintien d'une bonne hygiène.
 
 {{< amazon >}}
-- [Gel déboucheur enzymatique bio (entretien canalisations)](https://www.amazon.fr/s?k=deboucheur+enzymatique+bio+canalisation&tag=wtr097-21)
-- [Bicarbonate de soude alimentaire 1 kg](https://www.amazon.fr/s?k=bicarbonate+soude+alimentaire+1kg&tag=wtr097-21)
-- [Vinaigre blanc ménager 14°](https://www.amazon.fr/s?k=vinaigre+blanc+menager+14+degres&tag=wtr097-21)
+- [Gel déboucheur enzymatique bio (entretien canalisations)](https://www.amazon.fr/s?k=deboucheur+enzymatique+bio+canalisation&tag=vincentc01-21)
+- [Bicarbonate de soude alimentaire 1 kg](https://www.amazon.fr/s?k=bicarbonate+soude+alimentaire+1kg&tag=vincentc01-21)
+- [Vinaigre blanc ménager 14°](https://www.amazon.fr/s?k=vinaigre+blanc+menager+14+degres&tag=vincentc01-21)
 {{< /amazon >}}

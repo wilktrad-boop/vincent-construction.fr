@@ -95,10 +95,10 @@ Le coffrage en placo se finit comme n'importe quelle surface en plaque de plâtr
 Pour les angles sortants du coffrage, utilisez des **bandes armées métalliques** (cornières à enduire) pour un angle net et résistant aux chocs.
 
 {{< amazon >}}
-- [Tasseaux sapin raboté 30x30 mm (lot)](https://www.amazon.fr/s?k=tasseau+sapin+rabote+30x30&tag=wtr097-21)
-- [Trappe de visite placo 30x30 cm](https://www.amazon.fr/s?k=trappe+visite+placo+30x30&tag=wtr097-21)
-- [Mousse acoustique autocollante pour tuyaux](https://www.amazon.fr/s?k=mousse+acoustique+autocollante+tuyau+canalisation&tag=wtr097-21)
-- [Bande armée métallique cornière à enduire](https://www.amazon.fr/s?k=bande+armee+metallique+corniere+enduire+placo&tag=wtr097-21)
+- [Tasseaux sapin raboté 30x30 mm (lot)](https://www.amazon.fr/s?k=tasseau+sapin+rabote+30x30&tag=vincentc01-21)
+- [Trappe de visite placo 30x30 cm](https://www.amazon.fr/s?k=trappe+visite+placo+30x30&tag=vincentc01-21)
+- [Mousse acoustique autocollante pour tuyaux](https://www.amazon.fr/s?k=mousse+acoustique+autocollante+tuyau+canalisation&tag=vincentc01-21)
+- [Bande armée métallique cornière à enduire](https://www.amazon.fr/s?k=bande+armee+metallique+corniere+enduire+placo&tag=vincentc01-21)
 {{< /amazon >}}
 
 Pour accrocher un objet sur le coffrage, choisissez une [cheville Molly adaptée au BA13](/taille-cheville-molly-ba13/).

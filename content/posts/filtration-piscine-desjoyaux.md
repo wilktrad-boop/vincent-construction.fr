@@ -96,9 +96,9 @@ Le puits est un regard maçonné ou en PVC, généralement de 30 à 50 cm de dia
 - **Hivernage** : placer le F15 en position basse hors gel, ou le retirer et le stocker au sec
 
 {{< amazon >}}
-- [Bloc filtre F15 compatible Desjoyaux](https://www.amazon.fr/s?k=bloc+filtre+F15+desjoyaux&tag=wtr097-21)
-- [Pompe de relevage vide-cave submersible](https://www.amazon.fr/s?k=pompe+relevage+vide+cave+submersible&tag=wtr097-21)
-- [Kit hivernage piscine hors-sol et enterrée](https://www.amazon.fr/s?k=kit+hivernage+piscine&tag=wtr097-21)
+- [Bloc filtre F15 compatible Desjoyaux](https://www.amazon.fr/s?k=bloc+filtre+F15+desjoyaux&tag=vincentc01-21)
+- [Pompe de relevage vide-cave submersible](https://www.amazon.fr/s?k=pompe+relevage+vide+cave+submersible&tag=vincentc01-21)
+- [Kit hivernage piscine hors-sol et enterrée](https://www.amazon.fr/s?k=kit+hivernage+piscine&tag=vincentc01-21)
 {{< /amazon >}}
 
 Si la pompe est commandée par un relais ou une horloge, notre guide de [câblage d'un relais Finder](/cablage-relais-finder-24v-220v/) détaille le branchement.

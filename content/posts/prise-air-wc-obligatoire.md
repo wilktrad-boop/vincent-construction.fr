@@ -80,9 +80,9 @@ Quelques signes révélateurs :
 Si vous constatez un ou plusieurs de ces symptômes, un clapet aérateur bien positionné résoudra probablement le problème. Le coût est faible et la pose est accessible à un bricoleur motivé.
 
 {{< amazon >}}
-- [Clapet aérateur Durgo DN 32/40](https://www.amazon.fr/s?k=clapet+aerateur+durgo+32+40&tag=wtr097-21)
-- [Clapet anti-vide DN 50](https://www.amazon.fr/s?k=clapet+anti+vide+50+plomberie&tag=wtr097-21)
-- [Chapeau de ventilation PVC 100](https://www.amazon.fr/s?k=chapeau+ventilation+pvc+100&tag=wtr097-21)
+- [Clapet aérateur Durgo DN 32/40](https://www.amazon.fr/s?k=clapet+aerateur+durgo+32+40&tag=vincentc01-21)
+- [Clapet anti-vide DN 50](https://www.amazon.fr/s?k=clapet+anti+vide+50+plomberie&tag=vincentc01-21)
+- [Chapeau de ventilation PVC 100](https://www.amazon.fr/s?k=chapeau+ventilation+pvc+100&tag=vincentc01-21)
 {{< /amazon >}}
 
 Des bruits dans les tuyaux à l'ouverture d'un robinet relèvent d'une autre cause : voir [bruit de tuyauterie](/bruit-tuyauterie-quand-jouvre-robinet/).

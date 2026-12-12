@@ -106,9 +106,9 @@ Ajouter une diode de roue libre (1N4007) en antiparallèle sur la bobine d'un re
 Toujours utiliser le socle prévu pour le relais. Un 8 broches ne rentre pas dans un socle 11 broches et inversement.
 
 {{< amazon >}}
-- [Relais Finder 40.31 bobine 24V 10A](https://www.amazon.fr/s?k=relais+finder+40.31+24v&tag=wtr097-21)
-- [Socle relais Finder 95.05 rail DIN](https://www.amazon.fr/s?k=socle+finder+95.05&tag=wtr097-21)
-- [Multimètre numérique pour électricité](https://www.amazon.fr/s?k=multimetre+numerique+electricite&tag=wtr097-21)
+- [Relais Finder 40.31 bobine 24V 10A](https://www.amazon.fr/s?k=relais+finder+40.31+24v&tag=vincentc01-21)
+- [Socle relais Finder 95.05 rail DIN](https://www.amazon.fr/s?k=socle+finder+95.05&tag=vincentc01-21)
+- [Multimètre numérique pour électricité](https://www.amazon.fr/s?k=multimetre+numerique+electricite&tag=vincentc01-21)
 {{< /amazon >}}
 
 Le même raisonnement sur les fils et les tensions vaut pour une décoration lumineuse : voir notre [schéma de guirlande LED 3 fils](/schema-electrique-guirlande-led-3-fils/).

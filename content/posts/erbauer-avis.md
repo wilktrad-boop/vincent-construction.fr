@@ -87,10 +87,10 @@ Erbauer est une **très bonne marque pour le bricoleur sérieux** qui veut des o
 Si vous êtes artisan et que vos outils tournent tous les jours, investissez dans du Makita, Bosch Pro ou DeWalt. La durabilité et le SAV justifient la différence de prix. Mais si vous bricolez régulièrement le week-end, Erbauer fait parfaitement le job.
 
 {{< amazon >}}
-- [Makita DDF484 - Perceuse visseuse brushless 18V](https://www.amazon.fr/s?k=makita+DDF484+perceuse+visseuse+18V&tag=wtr097-21)
-- [Bosch Professional GSR 18V-55 - Perceuse visseuse](https://www.amazon.fr/s?k=bosch+professional+GSR+18V+perceuse&tag=wtr097-21)
-- [DeWalt DCD791 - Perceuse visseuse brushless](https://www.amazon.fr/s?k=dewalt+DCD791+perceuse+visseuse+brushless&tag=wtr097-21)
-- [Coffret embouts de vissage professionnel](https://www.amazon.fr/s?k=coffret+embouts+vissage+professionnel&tag=wtr097-21)
+- [Makita DDF484 - Perceuse visseuse brushless 18V](https://www.amazon.fr/s?k=makita+DDF484+perceuse+visseuse+18V&tag=vincentc01-21)
+- [Bosch Professional GSR 18V-55 - Perceuse visseuse](https://www.amazon.fr/s?k=bosch+professional+GSR+18V+perceuse&tag=vincentc01-21)
+- [DeWalt DCD791 - Perceuse visseuse brushless](https://www.amazon.fr/s?k=dewalt+DCD791+perceuse+visseuse+brushless&tag=vincentc01-21)
+- [Coffret embouts de vissage professionnel](https://www.amazon.fr/s?k=coffret+embouts+vissage+professionnel&tag=vincentc01-21)
 {{< /amazon >}}
 
 Côté jardin, notre guide de [montage du ressort de régulateur Briggs & Stratton](/montage-ressort-regulateur-briggs-stratton/) se fait avec un outillage de base.

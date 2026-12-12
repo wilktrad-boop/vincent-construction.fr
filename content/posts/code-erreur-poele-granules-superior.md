@@ -112,9 +112,9 @@ Si le code d'erreur réapparaît immédiatement sans avoir pu redémarrer, la pa
 - **Qualité des granulés** : utiliser des granulés certifiés EN Plus A1 ou DIN+ (moins de cendres, moins d'humidité)
 
 {{< amazon >}}
-- [Granulés de bois certifiés EN Plus A1 (sac 15 kg)](https://www.amazon.fr/s?k=granules+bois+en+plus+a1+15+kg&tag=wtr097-21)
-- [Aspirateur à cendres pour poêle](https://www.amazon.fr/s?k=aspirateur+cendres+poele&tag=wtr097-21)
-- [Vitrocéramique nettoyant poêle](https://www.amazon.fr/s?k=nettoyant+vitre+poele+granules&tag=wtr097-21)
+- [Granulés de bois certifiés EN Plus A1 (sac 15 kg)](https://www.amazon.fr/s?k=granules+bois+en+plus+a1+15+kg&tag=vincentc01-21)
+- [Aspirateur à cendres pour poêle](https://www.amazon.fr/s?k=aspirateur+cendres+poele&tag=vincentc01-21)
+- [Vitrocéramique nettoyant poêle](https://www.amazon.fr/s?k=nettoyant+vitre+poele+granules&tag=vincentc01-21)
 {{< /amazon >}}
 
 De l'eau dans le conduit est un autre signal à ne pas ignorer : voir [eau qui coule dans le tuyau du poêle](/eau-coule-tuyau-poele/).

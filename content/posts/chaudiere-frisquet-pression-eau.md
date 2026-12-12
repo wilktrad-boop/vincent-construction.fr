@@ -93,9 +93,9 @@ Ne purgez pas par la soupape de sécurité — elle n'est pas prévue pour cela 
 Ces opérations restent accessibles au bricoleur averti pour le vase d'expansion et le robinet de remplissage. Pour la soupape et le circuit hydraulique, un plombier-chauffagiste est préférable.
 
 {{< amazon >}}
-- [Manomètre de gonflage valve Schrader](https://www.amazon.fr/s?k=manometre+gonflage+valve+schrader&tag=wtr097-21)
-- [Vase d'expansion 8L pour chaudière](https://www.amazon.fr/s?k=vase+expansion+8l+chaudiere&tag=wtr097-21)
-- [Robinet de remplissage chaudière](https://www.amazon.fr/s?k=robinet+remplissage+chaudiere&tag=wtr097-21)
+- [Manomètre de gonflage valve Schrader](https://www.amazon.fr/s?k=manometre+gonflage+valve+schrader&tag=vincentc01-21)
+- [Vase d'expansion 8L pour chaudière](https://www.amazon.fr/s?k=vase+expansion+8l+chaudiere&tag=vincentc01-21)
+- [Robinet de remplissage chaudière](https://www.amazon.fr/s?k=robinet+remplissage+chaudiere&tag=vincentc01-21)
 {{< /amazon >}}
 
 Si votre chaudière est au fioul et en fin de vie, voyez aussi [par quoi remplacer une chaudière fioul](/remplacer-chaudiere-fioul/).

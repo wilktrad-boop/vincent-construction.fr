@@ -103,9 +103,9 @@ Sur un poêle fonctionnant en continu à faible puissance, augmenter le régime 
 Le ramonage annuel (obligatoire légalement) nettoie les dépôts de suies humides qui aggravent la condensation.
 
 {{< amazon >}}
-- [Conduit double paroi isolé inox 150mm](https://www.amazon.fr/s?k=conduit+double+paroi+isole+inox+150mm&tag=wtr097-21)
-- [Chapeau anti-refoulement conduit](https://www.amazon.fr/s?k=chapeau+anti+refoulement+conduit+fumee&tag=wtr097-21)
-- [Humidimètre bois](https://www.amazon.fr/s?k=humidimetre+bois&tag=wtr097-21)
+- [Conduit double paroi isolé inox 150mm](https://www.amazon.fr/s?k=conduit+double+paroi+isole+inox+150mm&tag=vincentc01-21)
+- [Chapeau anti-refoulement conduit](https://www.amazon.fr/s?k=chapeau+anti+refoulement+conduit+fumee&tag=vincentc01-21)
+- [Humidimètre bois](https://www.amazon.fr/s?k=humidimetre+bois&tag=vincentc01-21)
 {{< /amazon >}}
 
 Pensez aussi au combustible : un bois humide ou résineux charge les fumées en vapeur, comme nous l'expliquons à propos du [laurier en bois de chauffage](/bois-laurier-chauffage/).

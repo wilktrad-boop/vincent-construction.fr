@@ -68,9 +68,9 @@ Certains fabricants proposent des montants renforcés d'usine, en acier plus ép
 Pour les cas extrêmes (ballon d'eau chaude de 200 litres, par exemple), aucun montant placo ne suffira. Il faut alors créer un support indépendant fixé au sol et/ou au plafond, en tube acier ou en bois massif.
 
 {{< amazon >}}
-- [Montants M48 (lot de 10)](https://www.amazon.fr/s?k=montant+M48+placo+lot&tag=wtr097-21)
-- [Vis TRPF pour ossature métallique](https://www.amazon.fr/s?k=vis+TRPF+ossature+metallique+placo&tag=wtr097-21)
-- [Pince à sertir les montants placo](https://www.amazon.fr/s?k=pince+sertir+montant+placo&tag=wtr097-21)
+- [Montants M48 (lot de 10)](https://www.amazon.fr/s?k=montant+M48+placo+lot&tag=vincentc01-21)
+- [Vis TRPF pour ossature métallique](https://www.amazon.fr/s?k=vis+TRPF+ossature+metallique+placo&tag=vincentc01-21)
+- [Pince à sertir les montants placo](https://www.amazon.fr/s?k=pince+sertir+montant+placo&tag=vincentc01-21)
 {{< /amazon >}}
 
 Pour habiller des tuyaux plutôt que porter une charge, voir [le coffrage placo sans rail](/coffrage-placo-sans-rail/).

@@ -93,9 +93,9 @@ Si vous tenez à supprimer la fenêtre, vérifiez les obligations réglementaire
 > Un projet de salle de bain ? [Demandez un devis gratuit](/devis-gratuit/) pour une estimation personnalisée.
 
 {{< amazon >}}
-- [Joint silicone sanitaire transparent fongicide](https://www.amazon.fr/s?k=joint+silicone+sanitaire+transparent+fongicide+salle+bain&tag=wtr097-21)
-- [Bande d'étanchéité douche Sika](https://www.amazon.fr/s?k=bande+etancheite+douche+sika+mapei&tag=wtr097-21)
-- [Film occultant fenêtre salle de bain](https://www.amazon.fr/s?k=film+occultant+fenetre+salle+bain+depoli&tag=wtr097-21)
+- [Joint silicone sanitaire transparent fongicide](https://www.amazon.fr/s?k=joint+silicone+sanitaire+transparent+fongicide+salle+bain&tag=vincentc01-21)
+- [Bande d'étanchéité douche Sika](https://www.amazon.fr/s?k=bande+etancheite+douche+sika+mapei&tag=vincentc01-21)
+- [Film occultant fenêtre salle de bain](https://www.amazon.fr/s?k=film+occultant+fenetre+salle+bain+depoli&tag=vincentc01-21)
 {{< /amazon >}}
 
 Dans une petite salle d'eau, un [WC avec lave-main intégré](/wc-avec-lave-main-avantages-inconvenients/) libère de la place pour la douche.

@@ -81,9 +81,9 @@ En revanche, si vous avez une grande surface à nettoyer, du parquet, ou si vous
 **Conseil** : les modèles Silvercrest sont vendus en quantités limitées chez Lidl. Si vous en voulez un, surveillez les prospectus hebdomadaires ou le site Lidl.fr. Ils apparaissent généralement 2 à 3 fois par an.
 
 {{< amazon >}}
-- [Kärcher SC 3 EasyFix - Nettoyeur vapeur](https://www.amazon.fr/s?k=karcher+SC+3+easyfix+nettoyeur+vapeur&tag=wtr097-21)
-- [Bissell PowerFresh - Balai vapeur](https://www.amazon.fr/s?k=bissell+powerfresh+balai+vapeur&tag=wtr097-21)
-- [Patins microfibre universels pour balai vapeur](https://www.amazon.fr/s?k=patins+microfibre+balai+vapeur+universel&tag=wtr097-21)
+- [Kärcher SC 3 EasyFix - Nettoyeur vapeur](https://www.amazon.fr/s?k=karcher+SC+3+easyfix+nettoyeur+vapeur&tag=vincentc01-21)
+- [Bissell PowerFresh - Balai vapeur](https://www.amazon.fr/s?k=bissell+powerfresh+balai+vapeur&tag=vincentc01-21)
+- [Patins microfibre universels pour balai vapeur](https://www.amazon.fr/s?k=patins+microfibre+balai+vapeur+universel&tag=vincentc01-21)
 {{< /amazon >}}
 
 Pour équiper l'atelier plutôt que la maison, lisez notre [avis sur l'outillage Erbauer](/erbauer-avis/).

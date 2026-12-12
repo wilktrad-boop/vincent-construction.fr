@@ -94,8 +94,8 @@ Si les bruits persistent malgré ces interventions, le problème peut être plus
 Un plombier pourra diagnostiquer précisément l'origine du bruit et proposer une solution adaptée. Comptez 80-150 euros pour un diagnostic + intervention simple.
 
 {{< amazon >}}
-- [Anti-bélier à membrane pour canalisation](https://www.amazon.fr/s?k=anti+belier+plomberie+membrane&tag=wtr097-21)
-- [Réducteur de pression réglable](https://www.amazon.fr/s?k=reducteur+pression+eau+reglable&tag=wtr097-21)
-- [Manomètre de plomberie](https://www.amazon.fr/s?k=manometre+pression+eau+plomberie&tag=wtr097-21)
-- [Cartouche céramique mitigeur (universelle)](https://www.amazon.fr/s?k=cartouche+ceramique+mitigeur+40mm&tag=wtr097-21)
+- [Anti-bélier à membrane pour canalisation](https://www.amazon.fr/s?k=anti+belier+plomberie+membrane&tag=vincentc01-21)
+- [Réducteur de pression réglable](https://www.amazon.fr/s?k=reducteur+pression+eau+reglable&tag=vincentc01-21)
+- [Manomètre de plomberie](https://www.amazon.fr/s?k=manometre+pression+eau+plomberie&tag=vincentc01-21)
+- [Cartouche céramique mitigeur (universelle)](https://www.amazon.fr/s?k=cartouche+ceramique+mitigeur+40mm&tag=vincentc01-21)
 {{< /amazon >}}

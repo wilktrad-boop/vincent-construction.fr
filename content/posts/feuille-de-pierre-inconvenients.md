@@ -87,7 +87,7 @@ La feuille de pierre est un produit de niche qui convient pour des surfaces déc
 En revanche, pour une crédence de cuisine, une salle de bain ou toute surface soumise à l'humidité et aux chocs, mieux vaut opter pour un matériau plus résistant. Le carrelage grand format imitation pierre offre un rendu très proche pour un coût et un entretien bien inférieurs.
 
 {{< amazon >}}
-- [Feuille de pierre naturelle adhésive](https://www.amazon.fr/s?k=feuille+de+pierre+naturelle+adhesive+mural&tag=wtr097-21)
-- [Parement pierre reconstituée intérieur](https://www.amazon.fr/s?k=parement+pierre+reconstituee+interieur+mural&tag=wtr097-21)
-- [Vernis hydrofuge pierre naturelle](https://www.amazon.fr/s?k=vernis+hydrofuge+pierre+naturelle+interieur&tag=wtr097-21)
+- [Feuille de pierre naturelle adhésive](https://www.amazon.fr/s?k=feuille+de+pierre+naturelle+adhesive+mural&tag=vincentc01-21)
+- [Parement pierre reconstituée intérieur](https://www.amazon.fr/s?k=parement+pierre+reconstituee+interieur+mural&tag=vincentc01-21)
+- [Vernis hydrofuge pierre naturelle](https://www.amazon.fr/s?k=vernis+hydrofuge+pierre+naturelle+interieur&tag=vincentc01-21)
 {{< /amazon >}}

@@ -103,7 +103,7 @@ Si vos plinthes sont en bois brut ou verni :
 4. 2 couches finition satinée
 
 {{< amazon >}}
-- [Peinture satinée blanche pour boiseries et plinthes](https://www.amazon.fr/s?k=peinture+satinee+blanche+boiseries+plinthes&tag=wtr097-21)
-- [Sous-couche universelle pour boiseries](https://www.amazon.fr/s?k=sous-couche+universelle+boiseries&tag=wtr097-21)
-- [Pinceau plat queue de morue 50mm](https://www.amazon.fr/s?k=pinceau+plat+queue+morue+50mm&tag=wtr097-21)
+- [Peinture satinée blanche pour boiseries et plinthes](https://www.amazon.fr/s?k=peinture+satinee+blanche+boiseries+plinthes&tag=vincentc01-21)
+- [Sous-couche universelle pour boiseries](https://www.amazon.fr/s?k=sous-couche+universelle+boiseries&tag=vincentc01-21)
+- [Pinceau plat queue de morue 50mm](https://www.amazon.fr/s?k=pinceau+plat+queue+morue+50mm&tag=vincentc01-21)
 {{< /amazon >}}
